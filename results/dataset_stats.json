@@ -1,0 +1,23 @@
+{
+  "n_queries": 512,
+  "n_candidates": 1217,
+  "n_distinct_gold_concepts": 498,
+  "share_of_candidates_that_are_gold": 0.40920295809367296,
+  "exact_mapper_name_collisions": 1,
+  "share_of_queries_changed_after_normalization": {
+    "clean": 0.0,
+    "typo": 0.978515625,
+    "abbreviation": 0.375,
+    "word_drop": 0.642578125,
+    "punct_removed": 0.37890625
+  },
+  "timing_note": "ms_per_query: batched encode + search on CPU, index fitting excluded",
+  "exact_string_match_rate": 0.615234375,
+  "share_of_queries_changed_by_perturbation": {
+    "clean": 0.0,
+    "typo": 0.978515625,
+    "abbreviation": 0.447265625,
+    "word_drop": 0.689453125,
+    "punct_removed": 0.994140625
+  }
+}

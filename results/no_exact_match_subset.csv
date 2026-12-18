@@ -1,0 +1,7 @@
+method,n,acc@1
+exact (normalized),113,0.0
+fuzzy (RapidFuzz WRatio),113,0.36283185840707965
+TF-IDF char 3-5 grams,113,0.7522123893805309
+MiniLM-L6 (general),113,0.7610619469026548
+SapBERT (biomedical),113,0.7964601769911505
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",113,0.7876106194690266

@@ -1,0 +1,25 @@
+query,gold,predicted,domain
+Diabetic renal disease (disorder),Disorder of kidney due to diabetes mellitus,End-stage renal disease,Condition
+Fetus with unknown complication,Complete miscarriage,Complication occurring during pregnancy,Condition
+Stroke,Cerebrovascular accident,Stress,Condition
+First degree burn,Epidermal burn of skin,Burn injury,Condition
+Second degree burn,Partial thickness burn,Burn care,Condition
+Estrostep Fe 28 Day Pack,{5 (ethinyl estradiol 0.02 MG / norethindrone acetate 1 MG Oral Tablet) / 7 (ethinyl estradiol 0.03 MG / norethindrone acetate 1 MG Oral Tablet) / 9 (ethinyl estradiol 0.035 MG / norethindrone acetate 1 MG Oral Tablet) / 7 (ferrous fumarate 75 MG Oral...,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day],Drug
+Yaz 28 Day Pack,{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day],{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day],Drug
+Ortho Tri-Cyclen 28 Day Pack,{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack...,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day],Drug
+Trinessa 28 Day Pack,{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack...,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day],Drug
+Captopril 25 MG Oral Tablet,acetaminophen 750 MG / hydrocodone bitartrate 7.5 MG Oral Tablet,captopril,Drug
+Acetaminophen/Hydrocodone,acetaminophen 300 MG / hydrocodone bitartrate 10 MG Oral Tablet,acetaminophen 325 MG / hydrocodone bitartrate 7.5 MG Oral Tablet,Drug
+Natazia 28 Day Pack,{5 (dienogest 2 MG / estradiol valerate 2 MG Oral Tablet) / 17 (dienogest 3 MG / estradiol valerate 2 MG Oral Tablet) / 2 (estradiol valerate 1 MG Oral Tablet) / 2 (estradiol valerate 3 MG Oral Tablet) / 2 (inert ingredients 1 MG Oral Tablet) } Pack [N...,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day],Drug
+Carbon Dioxide,"Carbon dioxide, total [Moles/volume] in Blood",Carbon dioxide [Partial pressure] in Arterial blood,Measurement
+Glucose,Glucose [Mass/volume] in Blood,Glucose tolerance test,Measurement
+Triglycerides,Triglyceride [Mass/volume] in Serum or Plasma,Hypertriglyceridemia,Measurement
+Sodium,Sodium [Moles/volume] in Blood,Sodium [Moles/volume] in Serum or Plasma,Measurement
+Creatinine,Creatinine [Mass/volume] in Blood,Creatinine [Mass/volume] in Serum or Plasma,Measurement
+Odor of Urine,Appearance of Urine,Color of Urine,Measurement
+Peanut IgE Ab in Serum,Peanut IgE Ab [Units/volume] in Serum,Peanut,Measurement
+Urea Nitrogen,Urea nitrogen [Mass/volume] in Blood,Urea nitrogen [Mass/volume] in Serum or Plasma,Measurement
+RBC Auto (Bld) [#/Vol],Erythrocytes [#/volume] in Blood by Automated count,Leukocytes [#/volume] in Blood by Automated count,Measurement
+HER2 [Presence] in Breast cancer specimen by FISH,ERBB2 gene duplication [Presence] in Breast cancer specimen by FISH,HER2 [Presence] in Breast cancer specimen by Immune stain,Measurement
+Hemoglobin / Hematocrit / Platelet count,"Hemogram, automated, with RBC, WBC, Hgb, Hct, Indices, Platelet count, and manual WBC differential",Hemoglobin and Hematocrit panel - Blood,Measurement
+Seizure Count Cerebral Cortex Electroencephalogram (EEG),Electroencephalogram,Seizure disorder,Procedure

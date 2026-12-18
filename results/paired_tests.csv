@@ -1,0 +1,26 @@
+a,b,query_set,acc1_a_minus_b,diff_ci95_low,diff_ci95_high,a_right_b_wrong,a_wrong_b_right,mcnemar_exact_p
+SapBERT (biomedical),TF-IDF char 3-5 grams,clean,0.009765625,-0.01171875,0.03125,18,13,0.47312965989112854
+SapBERT (biomedical),TF-IDF char 3-5 grams,typo,-0.02734375,-0.0546875,-0.001953125,16,30,0.054076031858869555
+SapBERT (biomedical),TF-IDF char 3-5 grams,abbreviation,0.029296875,0.00390625,0.054736328124999734,28,13,0.027533155829587486
+SapBERT (biomedical),TF-IDF char 3-5 grams,word_drop,0.001953125,-0.0234375,0.029296875,25,24,1.0
+SapBERT (biomedical),TF-IDF char 3-5 grams,punct_removed,0.01171875,-0.009765625,0.033203125,19,13,0.37708558747544885
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",SapBERT (biomedical),clean,-0.001953125,-0.01953125,0.015625,9,10,1.0
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",SapBERT (biomedical),typo,0.015625,-0.001953125,0.033203125,14,6,0.11531829833984375
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",SapBERT (biomedical),abbreviation,-0.01171875,-0.03125,0.0078125,9,15,0.30745625495910645
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",SapBERT (biomedical),word_drop,0.00390625,-0.013671875,0.0234375,13,11,0.8388197422027588
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",SapBERT (biomedical),punct_removed,-0.00390625,-0.021484375,0.013671875,9,11,0.8238029479980469
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",TF-IDF char 3-5 grams,clean,0.0078125,-0.0078125,0.0234375,10,6,0.454498291015625
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",TF-IDF char 3-5 grams,typo,-0.01171875,-0.03515625,0.0078125,12,18,0.36159460805356514
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",TF-IDF char 3-5 grams,abbreviation,0.017578125,0.0,0.03515625,15,6,0.0783538818359375
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",TF-IDF char 3-5 grams,word_drop,0.005859375,-0.013671875,0.025390625,14,11,0.6900379657745361
+"hybrid (exact, then RRF of TF-IDF + SapBERT (biomedical))",TF-IDF char 3-5 grams,punct_removed,0.0078125,-0.0078125,0.0234375,10,6,0.454498291015625
+SapBERT (biomedical),MiniLM-L6 (general),clean,0.0078125,-0.013671875,0.029296875,17,13,0.5846647117286922
+SapBERT (biomedical),MiniLM-L6 (general),typo,0.06640625,0.037109375,0.09575195312499973,48,14,1.7428522601631996e-05
+SapBERT (biomedical),MiniLM-L6 (general),abbreviation,0.02734375,0.001953125,0.052734375,28,14,0.04355852192384191
+SapBERT (biomedical),MiniLM-L6 (general),word_drop,0.00390625,-0.019580078124999997,0.029296875,20,18,0.8714146793645341
+SapBERT (biomedical),MiniLM-L6 (general),punct_removed,0.009765625,-0.01171875,0.03125,18,13,0.47312965989112854
+TF-IDF char 3-5 grams,MiniLM-L6 (general),clean,-0.001953125,-0.017578125,0.013671875,8,9,1.0
+TF-IDF char 3-5 grams,MiniLM-L6 (general),typo,0.09375,0.06640625,0.125,56,8,5.562672242319724e-10
+TF-IDF char 3-5 grams,MiniLM-L6 (general),abbreviation,-0.001953125,-0.021484375,0.017578125,12,13,1.0
+TF-IDF char 3-5 grams,MiniLM-L6 (general),word_drop,0.001953125,-0.017578125,0.0234375,15,14,1.0
+TF-IDF char 3-5 grams,MiniLM-L6 (general),punct_removed,-0.001953125,-0.017578125,0.013671875,8,9,1.0
