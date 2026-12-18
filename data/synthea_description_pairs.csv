@@ -1,0 +1,513 @@
+src_table,source_vocabulary,source_code,source_description,target_concept_id,target_concept_name,target_domain,n_records
+conditions,SNOMED,10509002,Acute bronchitis (disorder),260139,Acute bronchitis,Condition,563
+conditions,SNOMED,109838007,Overlapping malignant neoplasm of colon,79740,Overlapping malignant neoplasm of colon,Condition,7
+conditions,SNOMED,110030002,Concussion injury of brain,4001336,Concussion injury of brain,Condition,6
+conditions,SNOMED,124171000119105,Chronic intractable migraine without aura,43530652,Chronic intractable migraine without aura,Condition,53
+conditions,SNOMED,126906006,Neoplasm of prostate,4129902,Neoplasm of prostate,Condition,30
+conditions,SNOMED,127013003,Diabetic renal disease (disorder),192279,Disorder of kidney due to diabetes mellitus,Condition,37
+conditions,SNOMED,128613002,Seizure disorder,4029498,Seizure disorder,Condition,40
+conditions,SNOMED,1501000119109,Proliferative diabetic retinopathy due to type II diabetes mellitus (disorder),43530685,Proliferative retinopathy due to type 2 diabetes mellitus,Condition,1
+conditions,SNOMED,1551000119108,Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (disorder),43530656,Nonproliferative retinopathy due to type 2 diabetes mellitus,Condition,7
+conditions,SNOMED,156073000,Fetus with unknown complication,40318618,Complete miscarriage,Condition,49
+conditions,SNOMED,15724005,Fracture of vertebral column without spinal cord injury,4048695,Fracture of vertebral column without spinal cord injury,Condition,1
+conditions,SNOMED,16114001,Fracture of ankle,4059173,Fracture of ankle,Condition,30
+conditions,SNOMED,162573006,Suspected lung cancer (situation),4038238,Suspected lung cancer,Observation,15
+conditions,SNOMED,162864005,Body mass index 30+ - obesity (finding),4060985,Body mass index 30+ - obesity,Observation,449
+conditions,SNOMED,1734006,Fracture of the vertebral column with spinal cord injury,4066995,Fracture of vertebral column with spinal cord injury,Condition,1
+conditions,SNOMED,185086009,Chronic obstructive bronchitis (disorder),258780,Emphysematous bronchitis,Condition,9
+conditions,SNOMED,19169002,Miscarriage in first trimester,4078393,Miscarriage in first trimester,Condition,221
+conditions,SNOMED,192127007,Child attention deficit disorder,440086,Child attention deficit disorder,Condition,20
+conditions,SNOMED,195662009,Acute viral pharyngitis (disorder),4112343,Acute viral pharyngitis,Condition,653
+conditions,SNOMED,196416002,Impacted molars,4055754,Impacted molars,Condition,57
+conditions,SNOMED,197927001,Recurrent urinary tract infection,4056621,Recurrent urinary tract infection,Condition,13
+conditions,SNOMED,198992004,Antepartum eclampsia,137613,Eclampsia in pregnancy,Condition,26
+conditions,SNOMED,201834006,Localized  primary osteoarthritis of the hand,75036,"Localized, primary osteoarthritis of the hand",Condition,26
+conditions,SNOMED,22298006,Myocardial Infarction,4329847,Myocardial infarction,Condition,21
+conditions,SNOMED,230265002,Familial Alzheimer's disease of early onset (disorder),4043241,Familial Alzheimer's disease of early onset,Condition,4
+conditions,SNOMED,230690007,Stroke,381316,Cerebrovascular accident,Condition,48
+conditions,SNOMED,232353008,Perennial allergic rhinitis with seasonal variation,4048171,Perennial allergic rhinitis with seasonal variation,Condition,32
+conditions,SNOMED,233604007,Pneumonia,255848,Pneumonia,Condition,8
+conditions,SNOMED,233678006,Childhood asthma,4051466,Childhood asthma,Condition,29
+conditions,SNOMED,236077008,Protracted diarrhea,4341247,Protracted diarrhea,Condition,7
+conditions,SNOMED,237602007,Metabolic syndrome X (disorder),436940,Metabolic syndrome X,Condition,74
+conditions,SNOMED,239720000,Tear of meniscus of knee,4035415,Tear of meniscus of knee,Condition,6
+conditions,SNOMED,239872002,Osteoarthritis of hip,4079749,Osteoarthritis of hip,Condition,21
+conditions,SNOMED,239873007,Osteoarthritis of knee,4079750,Osteoarthritis of knee,Condition,65
+conditions,SNOMED,24079001,Atopic dermatitis,133834,Atopic dermatitis,Condition,20
+conditions,SNOMED,241929008,Acute allergic reaction,4084167,Acute allergic reaction,Condition,19
+conditions,SNOMED,254632001,Small cell carcinoma of lung (disorder),4110591,Small cell carcinoma of lung,Condition,1
+conditions,SNOMED,254637007,Non-small cell lung cancer (disorder),4115276,Non-small cell lung cancer,Condition,14
+conditions,SNOMED,254837009,Malignant neoplasm of breast (disorder),4112853,Malignant tumor of breast,Condition,21
+conditions,SNOMED,262574004,Bullet wound,4094814,Bullet wound,Condition,9
+conditions,SNOMED,263102004,Fracture subluxation of wrist,4134304,Fracture subluxation of wrist,Condition,41
+conditions,SNOMED,26929004,Alzheimer's disease (disorder),378419,Alzheimer's disease,Condition,25
+conditions,SNOMED,271737000,Anemia (disorder),439777,Anemia,Condition,300
+conditions,SNOMED,275272006,Brain damage - traumatic,4132546,Traumatic brain injury,Condition,6
+conditions,SNOMED,283371005,Laceration of forearm,4155034,Laceration of forearm,Condition,43
+conditions,SNOMED,283385000,Laceration of thigh,4152936,Laceration of thigh,Condition,35
+conditions,SNOMED,284549007,Laceration of hand,4113008,Laceration of hand,Condition,36
+conditions,SNOMED,284551006,Laceration of foot,4109685,Laceration of foot,Condition,33
+conditions,SNOMED,301011002,Escherichia coli urinary tract infection,4116491,Escherichia coli urinary tract infection,Condition,47
+conditions,SNOMED,302870006,Hypertriglyceridemia (disorder),4120314,Hypertriglyceridemia,Condition,74
+conditions,SNOMED,307731004,Injury of tendon of the rotator cuff of shoulder,4146173,Injury of tendon of the rotator cuff of shoulder,Condition,12
+conditions,SNOMED,30832001,Rupture of patellar tendon,4149245,Rupture of patellar tendon,Condition,7
+conditions,SNOMED,314994000,Metastasis from malignant tumor of prostate (disorder),4196262,Metastasis from malignant tumor of prostate,Condition,5
+conditions,SNOMED,33737001,Fracture of rib,4142905,Fracture of rib,Condition,17
+conditions,SNOMED,359817006,Closed fracture of hip,4230399,Closed fracture of hip,Condition,10
+conditions,SNOMED,35999006,Blighted ovum,4262136,Blighted ovum,Condition,17
+conditions,SNOMED,363406005,Malignant tumor of colon,4180790,Malignant tumor of colon,Condition,7
+conditions,SNOMED,367498001,Seasonal allergic rhinitis,4280726,Seasonal allergic rhinitis,Condition,15
+conditions,SNOMED,368581000119106,Neuropathy due to type 2 diabetes mellitus (disorder),37016354,Neuropathy due to type 2 diabetes mellitus,Condition,24
+conditions,SNOMED,36923009,Major depression  single episode,4282096,"Major depression, single episode",Condition,1
+conditions,SNOMED,36971009,Sinusitis (disorder),4283893,Sinusitis,Condition,66
+conditions,SNOMED,370143000,Major depression disorder,4152280,Major depressive disorder,Condition,5
+conditions,SNOMED,370247008,Facial laceration,4156265,Facial laceration,Condition,36
+conditions,SNOMED,38822007,Cystitis,195588,Cystitis,Condition,30
+conditions,SNOMED,398254007,Preeclampsia,439393,Pre-eclampsia,Condition,19
+conditions,SNOMED,39848009,Whiplash injury to neck,4218389,Whiplash injury to neck,Condition,55
+conditions,SNOMED,399211009,History of myocardial infarction (situation),4163874,History of myocardial infarction,Observation,21
+conditions,SNOMED,40055000,Chronic sinusitis (disorder),257012,Chronic sinusitis,Condition,236
+conditions,SNOMED,40275004,Contact dermatitis,134438,Contact dermatitis,Condition,5
+conditions,SNOMED,403190006,First degree burn,4296204,Epidermal burn of skin,Condition,18
+conditions,SNOMED,403191005,Second degree burn,4296205,Partial thickness burn,Condition,19
+conditions,SNOMED,408512008,Body mass index 40+ - severely obese (finding),4256640,Body mass index 40+ - severely obese,Observation,8
+conditions,SNOMED,410429000,Cardiac Arrest,321042,Cardiac arrest,Condition,47
+conditions,SNOMED,422034002,Diabetic retinopathy associated with type II diabetes mellitus (disorder),4226121,Retinopathy due to type 2 diabetes mellitus,Condition,13
+conditions,SNOMED,424132000,Non-small cell carcinoma of lung  TNM stage 1 (disorder),4310703,"Non-small cell carcinoma of lung, TNM stage 1",Condition,14
+conditions,SNOMED,428251008,History of appendectomy,4323208,History of appendectomy,Observation,50
+conditions,SNOMED,429007001,History of cardiac arrest (situation),4324181,History of cardiac arrest,Observation,47
+conditions,SNOMED,431855005,Chronic kidney disease stage 1 (disorder),443614,Chronic kidney disease stage 1,Condition,32
+conditions,SNOMED,431856006,Chronic kidney disease stage 2 (disorder),443601,Chronic kidney disease stage 2,Condition,8
+conditions,SNOMED,43878008,Streptococcal sore throat (disorder),28060,Streptococcal sore throat,Condition,157
+conditions,SNOMED,44054006,Diabetes,201826,Type 2 diabetes mellitus,Condition,76
+conditions,SNOMED,443165006,Pathological fracture due to osteoporosis (disorder),40480160,Pathological fracture due to osteoporosis,Condition,18
+conditions,SNOMED,444448004,Injury of medial collateral ligament of knee,40479422,Injury of medial collateral ligament of knee,Condition,11
+conditions,SNOMED,444470001,Injury of anterior cruciate ligament,40479768,Injury of anterior cruciate ligament,Condition,4
+conditions,SNOMED,44465007,Sprain of ankle,81151,Sprain of ankle,Condition,134
+conditions,SNOMED,444814009,Viral sinusitis (disorder),40481087,Viral sinusitis,Condition,1248
+conditions,SNOMED,446096008,Perennial allergic rhinitis,40486433,Perennial allergic rhinitis,Condition,28
+conditions,SNOMED,449868002,Smokes tobacco daily,42709996,Smokes tobacco daily,Observation,7
+conditions,SNOMED,45816000,Pyelonephritis,198199,Pyelonephritis,Condition,1
+conditions,SNOMED,47693006,Rupture of appendix,4166224,Rupture of appendix,Condition,12
+conditions,SNOMED,48333001,Burn injury(morphologic abnormality),4168004,Burn injury,Observation,2
+conditions,SNOMED,49436004,Atrial Fibrillation,313217,Atrial fibrillation,Condition,34
+conditions,SNOMED,53741008,Coronary Heart Disease,317576,Coronary arteriosclerosis,Condition,61
+conditions,SNOMED,55680006,Drug overdose,4208104,Drug overdose,Condition,52
+conditions,SNOMED,55822004,Hyperlipidemia,432867,Hyperlipidemia,Condition,136
+conditions,SNOMED,5602001,Opioid abuse (disorder),438130,Opioid abuse,Condition,11
+conditions,SNOMED,58150001,Fracture of clavicle,4237458,Fracture of clavicle,Condition,27
+conditions,SNOMED,59621000,Hypertension,320128,Essential hypertension,Condition,302
+conditions,SNOMED,6072007,Bleeding from anus,4245614,Bleeding from anus,Condition,7
+conditions,SNOMED,62106007,Concussion with no loss of consciousness,378001,Concussion with no loss of consciousness,Condition,77
+conditions,SNOMED,62564004,Concussion with loss of consciousness,375671,Concussion with loss of consciousness,Condition,21
+conditions,SNOMED,64859006,Osteoporosis (disorder),80502,Osteoporosis,Condition,57
+conditions,SNOMED,65363002,Otitis media,372328,Otitis media,Condition,196
+conditions,SNOMED,65966004,Fracture of forearm,4278672,Fracture of forearm,Condition,44
+conditions,SNOMED,67811000119102,Primary small cell malignant neoplasm of lung  TNM stage 1 (disorder),37395648,"Primary small cell malignant neoplasm of lung, TNM stage 1",Condition,1
+conditions,SNOMED,68496003,Polyp of colon,4285898,Polyp of colon,Condition,79
+conditions,SNOMED,69896004,Rheumatoid arthritis,80809,Rheumatoid arthritis,Condition,2
+conditions,SNOMED,703151001,History of single seizure (situation),45766064,History of single seizure,Observation,40
+conditions,SNOMED,70704007,Sprain of wrist,78272,Sprain of wrist,Condition,56
+conditions,SNOMED,713197008,Recurrent rectal polyp,37017023,Recurrent rectal polyp,Condition,20
+conditions,SNOMED,7200002,Alcoholism,4218106,Alcoholism,Condition,10
+conditions,SNOMED,72892002,Normal pregnancy,4217975,Normal pregnancy,Condition,516
+conditions,SNOMED,74400008,Appendicitis,440448,Appendicitis,Condition,50
+conditions,SNOMED,75498004,Acute bacterial sinusitis (disorder),4294548,Acute bacterial sinusitis,Condition,69
+conditions,SNOMED,79586000,Tubal pregnancy,199076,Tubal pregnancy,Condition,41
+conditions,SNOMED,80394007,Hyperglycemia (disorder),4214376,Hyperglycemia,Condition,44
+conditions,SNOMED,82423001,Chronic pain,436096,Chronic pain,Condition,55
+conditions,SNOMED,83664006,Idiopathic atrophic hypothyroidism,4309027,Idiopathic atrophic hypothyroidism,Condition,11
+conditions,SNOMED,84757009,Epilepsy,380378,Epilepsy,Condition,22
+conditions,SNOMED,87433001,Pulmonary emphysema (disorder),261325,Pulmonary emphysema,Condition,18
+conditions,SNOMED,88805009,Chronic congestive heart failure (disorder),4229440,Chronic congestive heart failure,Condition,57
+conditions,SNOMED,90560007,Gout,440674,Gout,Condition,5
+conditions,SNOMED,90781000119102,Microalbuminuria due to type 2 diabetes mellitus (disorder),45769905,Microalbuminuria due to type 2 diabetes mellitus,Condition,8
+conditions,SNOMED,92691004,Carcinoma in situ of prostate (disorder),200970,Carcinoma in situ of prostate,Condition,27
+conditions,SNOMED,93761005,Primary malignant neoplasm of colon,197500,Primary malignant neoplasm of colon,Condition,1
+conditions,SNOMED,94260004,Secondary malignant neoplasm of colon,4311765,Secondary malignant neoplasm of colon,Condition,4
+conditions,SNOMED,95417003,Primary fibromyalgia syndrome,4316217,Primary fibromyalgia syndrome,Condition,2
+conditions,SNOMED,97331000119101,Macular edema and retinopathy due to type 2 diabetes mellitus (disorder),45770830,Macular edema and retinopathy due to type 2 diabetes mellitus,Condition,1
+medications,RxNorm,1000126,1 ML medroxyPROGESTERone acetate 150 MG/ML Injection,40224805,1 ML medroxyprogesterone acetate 150 MG/ML Injection,Drug,38
+medications,RxNorm,1000126,1 ML medroxyprogesterone acetate 150 MG/ML Injection,40224805,1 ML medroxyprogesterone acetate 150 MG/ML Injection,Drug,90
+medications,RxNorm,1014676,cetirizine hydrochloride 5 MG Oral Tablet,40228230,cetirizine hydrochloride 5 MG Oral Tablet,Drug,12
+medications,RxNorm,1014678,cetirizine hydrochloride 10 MG Oral Tablet,40228214,cetirizine hydrochloride 10 MG Oral Tablet,Drug,1
+medications,RxNorm,1043400,Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution,40229134,acetaminophen 21.7 MG/ML / dextromethorphan hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution,Drug,126
+medications,RxNorm,1049221,Acetaminophen 325 MG / oxyCODONE Hydrochloride 5 MG Oral Tablet,40231925,acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet,Drug,37
+medications,RxNorm,1049221,Acetaminophen 325 MG / Oxycodone Hydrochloride 5 MG Oral Tablet,40231925,acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet,Drug,80
+medications,RxNorm,1049630,diphenhydrAMINE Hydrochloride 25 MG Oral Tablet,40232448,diphenhydramine hydrochloride 25 MG Oral Tablet,Drug,30
+medications,RxNorm,105078,Penicillin G 375 MG/ML Injectable Solution,19006318,penicillin G 375 MG/ML Injectable Solution,Drug,2
+medications,RxNorm,105585,Methotrexate 2.5 MG Oral Tablet,19007332,methotrexate 2.5 MG Oral Tablet,Drug,2
+medications,RxNorm,106258,Hydrocortisone 10 MG/ML Topical Cream,19008572,hydrocortisone 10 MG/ML Topical Cream,Drug,22
+medications,RxNorm,106892,insulin human  isophane 70 UNT/ML / Regular Insulin  Human 30 UNT/ML Injectable Suspension [Humulin],19009384,"insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",Drug,3880
+medications,RxNorm,1091392,Methylphenidate Hydrochloride 20 MG Oral Tablet,40236446,methylphenidate hydrochloride 20 MG Oral Tablet,Drug,5
+medications,RxNorm,1094107,Phenazopyridine hydrochloride 100 MG Oral Tablet,40236824,phenazopyridine hydrochloride 100 MG Oral Tablet,Drug,76
+medications,RxNorm,1100184,Donepezil hydrochloride 23 MG Oral Tablet,40239151,donepezil hydrochloride 23 MG Oral Tablet,Drug,3
+medications,RxNorm,1114085,100 ML zoledronic acid 0.04 MG/ML Injection,40241455,100 ML zoledronic acid 0.04 MG/ML Injection,Drug,2
+medications,RxNorm,1190795,Atropine Sulfate 1 MG/ML Injectable Solution,40243436,1 ML atropine sulfate 1 MG/ML Injection,Drug,16
+medications,RxNorm,1359133,Estrostep Fe 28 Day Pack,42902245,{5 (ethinyl estradiol 0.02 MG / norethindrone acetate 1 MG Oral Tablet) / 7 (ethinyl estradiol 0.03 MG / norethindrone acetate 1 MG Oral Tablet) / 9 (ethinyl estradiol 0.035 MG / norethindrone acetate 1 MG Oral Tablet) / 7 (ferrous fumarate 75 MG Oral...,Drug,8
+medications,RxNorm,1363309,Chlorpheniramine Maleate 4 MG Oral Tablet,43012036,chlorpheniramine maleate 4 MG Oral Tablet,Drug,2
+medications,RxNorm,1367439,NuvaRing 0.12/0.015 MG per 24HR 21 Day Vaginal Ring,43012433,21 DAY ethinyl estradiol 0.000625 MG/HR / etonogestrel 0.005 MG/HR Vaginal System [NuvaRing],Drug,52
+medications,RxNorm,141918,Terfenadine 60 MG Oral Tablet,1150837,terfenadine 60 MG Oral Tablet,Drug,9
+medications,RxNorm,1534809,168 HR Ethinyl Estradiol 0.00146 MG/HR / norelgestromin 0.00625 MG/HR Transdermal System,44816277,168 HR ethinyl estradiol 0.00146 MG/HR / norelgestromin 0.00625 MG/HR Transdermal System,Drug,30
+medications,RxNorm,1599803,24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule,45892894,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,Drug,7
+medications,RxNorm,1601380,palbociclib 100 MG Oral Capsule,45892078,palbociclib 100 MG Oral Capsule,Drug,2
+medications,RxNorm,1605257,Liletta 52 MG Intrauterine System,46221626,levonorgestrel 0.000813 MG/HR Intrauterine System [Liletta],Drug,14
+medications,RxNorm,1650142,Doxycycline Monohydrate 100 MG Oral Tablet,46233710,doxycycline monohydrate 100 MG Oral Tablet,Drug,1
+medications,RxNorm,1652673,Doxycycline Monohydrate 50 MG Oral Tablet,46233988,doxycycline monohydrate 50 MG Oral Tablet,Drug,1
+medications,RxNorm,1660014,1 ML Epinephrine 1 MG/ML Injection,46275916,1 ML epinephrine 1 MG/ML Injection,Drug,16
+medications,RxNorm,1719286,10 ML Furosemide 10 MG/ML Injection,35603224,10 ML furosemide 10 MG/ML Injection,Drug,51
+medications,RxNorm,1732186,100 ML Epirubicin Hydrochloride 2 MG/ML Injection,35605881,100 ML epirubicin hydrochloride 2 MG/ML Injection,Drug,24
+medications,RxNorm,1734340,Etoposide 100 MG Injection,35606289,etoposide 100 MG Injection,Drug,31
+medications,RxNorm,1734919,Cyclophosphamide 1000 MG Injection,35606514,cyclophosphamide 1000 MG Injection,Drug,16
+medications,RxNorm,1736776,10 ML oxaliplatin 5 MG/ML Injection,35603924,10 ML oxaliplatin 5 MG/ML Injection,Drug,17
+medications,RxNorm,1736854,Cisplatin 50 MG Injection,35604087,cisplatin 50 MG Injection,Drug,572
+medications,RxNorm,1790099,10 ML Doxorubicin Hydrochloride 2 MG/ML Injection,42629347,10 ML doxorubicin hydrochloride 2 MG/ML Injection,Drug,32
+medications,RxNorm,1803932,Leucovorin 100 MG Injection,40220871,leucovorin 100 MG Injection,Drug,17
+medications,RxNorm,1804799,Alteplase 100 MG Injection,40220960,alteplase 100 MG Injection,Drug,28
+medications,RxNorm,1856546,Kyleena 19.5 MG Intrauterine System,1718412,levonorgestrel 0.000729 MG/HR Intrauterine System [Kyleena],Drug,16
+medications,RxNorm,1860154,Abuse-Deterrent 12 HR Oxycodone Hydrochloride 15 MG Extended Release Oral Tablet,1718701,Abuse-Deterrent 12 HR oxycodone hydrochloride 15 MG Extended Release Oral Tablet,Drug,83
+medications,RxNorm,1860480,1 ML DOCEtaxel 20 MG/ML Injection,1718758,1 ML docetaxel 20 MG/ML Injection,Drug,27
+medications,RxNorm,1870230,NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector,1594382,NDA020800 0.3 ML epinephrine 1 MG/ML Auto-Injector,Drug,107
+medications,RxNorm,1873983,ribociclib 200 MG Oral Tablet,1592922,ribociclib 200 MG Oral Tablet,Drug,1
+medications,RxNorm,1940648,neratinib 40 MG Oral Tablet,793851,neratinib 40 MG Oral Tablet,Drug,1
+medications,RxNorm,197319,Allopurinol 100 MG Oral Tablet,1167323,allopurinol 100 MG Oral Tablet,Drug,2
+medications,RxNorm,197361,Amlodipine 5 MG Oral Tablet,1332419,amlodipine 5 MG Oral Tablet,Drug,921
+medications,RxNorm,197378,Astemizole 10 MG Oral Tablet,1150771,astemizole 10 MG Oral Tablet,Drug,14
+medications,RxNorm,197541,Colchicine 0.6 MG Oral Tablet,1101556,colchicine 0.6 MG Oral Tablet,Drug,1
+medications,RxNorm,197591,Diazepam 5 MG Oral Tablet,723042,diazepam 5 MG Oral Tablet,Drug,24
+medications,RxNorm,197604,Digoxin 0.125 MG Oral Tablet,19018935,digoxin 0.125 MG Oral Tablet,Drug,1278
+medications,RxNorm,198014,Naproxen 500 MG Oral Tablet,19019273,naproxen 500 MG Oral Tablet,Drug,5
+medications,RxNorm,198031,24hr nicotine transdermal patch,19019308,24 HR nicotine 0.292 MG/HR Transdermal System,Drug,7
+medications,RxNorm,198240,Tamoxifen 10 MG Oral Tablet,19019851,tamoxifen 10 MG Oral Tablet,Drug,7
+medications,RxNorm,198405,Ibuprofen 100 MG Oral Tablet,19019979,ibuprofen 100 MG Oral Tablet,Drug,123
+medications,RxNorm,2001499,Vitamin B 12 5 MG/ML Injectable Solution,964261,vitamin B12 5 MG/ML Injectable Solution,Drug,53
+medications,RxNorm,204892,clonazePAM 0.25 MG Oral Tablet,19028343,clonazepam 0.25 MG Oral Tablet,Drug,22
+medications,RxNorm,205923,1 ML Epoetin Alfa 4000 UNT/ML Injection [Epogen],19030765,1 ML epoetin alfa 4000 UNT/ML Injection [Epogen],Drug,3388
+medications,RxNorm,2119714,5 ML hyaluronidase-oysk 2000 UNT/ML / trastuzumab 120 MG/ML Injection,1366764,5 ML hyaluronidase-oysk 2000 UNT/ML / trastuzumab-oysk 120 MG/ML Injection,Drug,1
+medications,RxNorm,2123111,NDA020503 200 ACTUAT Albuterol 0.09 MG/ACTUAT Metered Dose Inhaler,1511248,NDA020503 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler,Drug,2072
+medications,RxNorm,241834,cycloSPORINE  modified 100 MG Oral Capsule,19010522,"cyclosporine, modified 100 MG Oral Capsule",Drug,1
+medications,RxNorm,243670,Aspirin 81 MG Oral Tablet,19059056,aspirin 81 MG Oral Tablet,Drug,17
+medications,RxNorm,259255,Atorvastatin 80 MG Oral Tablet,1545959,atorvastatin 80 MG Oral Tablet,Drug,11
+medications,RxNorm,308182,Amoxicillin 250 MG Oral Capsule,19073183,amoxicillin 250 MG Oral Capsule,Drug,104
+medications,RxNorm,308192,Amoxicillin 500 MG Oral Tablet,19073188,amoxicillin 500 MG Oral Tablet,Drug,28
+medications,RxNorm,308971,Carbamazepine[Tegretol],19074679,carbamazepine 20 MG/ML Oral Suspension [Tegretol],Drug,21
+medications,RxNorm,309043,12 HR Cefaclor 500 MG Extended Release Oral Tablet,19074841,12 HR cefaclor 500 MG Extended Release Oral Tablet,Drug,1
+medications,RxNorm,309045,Cefaclor 250 MG Oral Capsule,19074843,cefaclor 250 MG Oral Capsule,Drug,3
+medications,RxNorm,309097,Cefuroxime 250 MG Oral Tablet,19075001,cefuroxime 250 MG Oral Tablet,Drug,37
+medications,RxNorm,309362,Clopidogrel 75 MG Oral Tablet,19075601,clopidogrel 75 MG Oral Tablet,Drug,904
+medications,RxNorm,310261,exemestane 25 MG Oral Tablet,19077218,exemestane 25 MG Oral Tablet,Drug,1
+medications,RxNorm,310325,ferrous sulfate 325 MG Oral Tablet,19077344,ferrous sulfate 325 MG Oral Tablet,Drug,43
+medications,RxNorm,310385,FLUoxetine 20 MG Oral Capsule,19077463,fluoxetine 20 MG Oral Capsule,Drug,8
+medications,RxNorm,310436,Galantamine 4 MG Oral Tablet,19077572,galantamine 4 MG Oral Tablet,Drug,17
+medications,RxNorm,310798,Hydrochlorothiazide 25 MG Oral Tablet,19078106,hydrochlorothiazide 25 MG Oral Tablet,Drug,3954
+medications,RxNorm,310965,Ibuprofen 200 MG Oral Tablet,19078461,ibuprofen 200 MG Oral Tablet,Drug,188
+medications,RxNorm,311372,Loratadine 10 MG Oral Tablet,1107882,loratadine 10 MG Oral Tablet,Drug,6
+medications,RxNorm,311989,Nitrofurantoin 5 MG/ML Oral Suspension,920300,nitrofurantoin 5 MG/ML Oral Suspension,Drug,76
+medications,RxNorm,311995,NITROFURANTOIN  MACROCRYSTALS 50 MG Oral Capsule,920334,"nitrofurantoin, macrocrystals 50 MG Oral Capsule",Drug,13
+medications,RxNorm,312617,predniSONE 5 MG Oral Tablet,1551192,prednisone 5 MG Oral Tablet,Drug,19
+medications,RxNorm,312938,Sertraline 100 MG Oral Tablet,739207,sertraline 100 MG Oral Tablet,Drug,3
+medications,RxNorm,312961,Simvastatin 20 MG Oral Tablet,1539411,simvastatin 20 MG Oral Tablet,Drug,948
+medications,RxNorm,313185,Tacrine 10 MG Oral Capsule,836659,tacrine 10 MG Oral Capsule,Drug,5
+medications,RxNorm,313782,Acetaminophen 325 MG Oral Tablet,1127433,acetaminophen 325 MG Oral Tablet,Drug,644
+medications,RxNorm,313820,Acetaminophen 160 MG Chewable Tablet,19079924,acetaminophen 160 MG Chewable Tablet,Drug,148
+medications,RxNorm,313988,Furosemide 40 MG Oral Tablet,957136,furosemide 40 MG Oral Tablet,Drug,57
+medications,RxNorm,314231,Simvastatin 10 MG Oral Tablet,1539463,simvastatin 10 MG Oral Tablet,Drug,2273
+medications,RxNorm,389221,Etonogestrel 68 MG Drug Implant,1519937,etonogestrel 68 MG Drug Implant,Drug,83
+medications,RxNorm,477045,Chlorpheniramine Maleate 2 MG/ML Oral Solution,19112599,chlorpheniramine maleate 2 MG/ML Oral Solution,Drug,15
+medications,RxNorm,483438,pregabalin 100 MG Oral Capsule,734356,pregabalin 100 MG Oral Capsule,Drug,1
+medications,RxNorm,562251,Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet,1713671,amoxicillin 250 MG / clavulanate 125 MG Oral Tablet,Drug,271
+medications,RxNorm,583214,Paclitaxel 100 MG Injection,1378388,paclitaxel 100 MG Injection,Drug,16
+medications,RxNorm,583214,PACLitaxel 100 MG Injection,1378388,paclitaxel 100 MG Injection,Drug,541
+medications,RxNorm,608139,atomoxetine 100 MG Oral Capsule,19123231,atomoxetine 100 MG Oral Capsule,Drug,3
+medications,RxNorm,665078,Loratadine 5 MG Chewable Tablet,19125062,loratadine 5 MG Chewable Tablet,Drug,33
+medications,RxNorm,705129,Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray,19126352,nitroglycerin 0.4 MG/ACTUAT Mucosal Spray,Drug,1264
+medications,RxNorm,727762,5 ML fulvestrant 50 MG/ML Prefilled Syringe,1304048,5 ML fulvestrant 50 MG/ML Prefilled Syringe,Drug,1
+medications,RxNorm,748856,Yaz 28 Day Pack,19127904,{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day],Drug,107
+medications,RxNorm,748879,Levora 0.15/30 28 Day Pack,19127918,{21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Levora 0.15/30 28 Day],Drug,93
+medications,RxNorm,748962,Camila 28 Day Pack,19127922,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day],Drug,83
+medications,RxNorm,749762,Seasonique 91 Day Pack,19128009,{7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique],Drug,97
+medications,RxNorm,749785,Ortho Tri-Cyclen 28 Day Pack,19128022,{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack...,Drug,15
+medications,RxNorm,749882,Norinyl 1+50 28 Day Pack,19128065,{7 (inert ingredients 1 MG Oral Tablet) / 21 (mestranol 0.05 MG / norethindrone 1 MG Oral Tablet) } Pack [Norinyl 1+50 28 Day],Drug,14
+medications,RxNorm,751905,Trinessa 28 Day Pack,19128263,{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack...,Drug,113
+medications,RxNorm,752899,0.25 ML Leuprolide Acetate 30 MG/ML Prefilled Syringe,1351705,0.25 ML leuprolide acetate 30 MG/ML Prefilled Syringe,Drug,27
+medications,RxNorm,757594,Jolivette 28 Day Pack,19129144,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day],Drug,106
+medications,RxNorm,789980,Ampicillin 100 MG/ML Injectable Solution,19129655,ampicillin 100 MG/ML Injectable Solution,Drug,2
+medications,RxNorm,807283,Mirena 52 MG Intrauterine System,19132304,levonorgestrel 0.000833 MG/HR Intrauterine System [Mirena],Drug,73
+medications,RxNorm,831533,Errin 28 Day Pack,19133679,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day],Drug,79
+medications,RxNorm,833036,Captopril 25 MG Oral Tablet,19133768,acetaminophen 750 MG / hydrocodone bitartrate 7.5 MG Oral Tablet,Drug,17
+medications,RxNorm,834061,Penicillin V Potassium 250 MG Oral Tablet,19133873,penicillin V potassium 250 MG Oral Tablet,Drug,76
+medications,RxNorm,834102,Penicillin V Potassium 500 MG Oral Tablet,19133905,penicillin V potassium 500 MG Oral Tablet,Drug,70
+medications,RxNorm,834357,3 ML Amiodarone hydrocholoride 50 MG/ML Prefilled Syringe,1310034,3 ML amiodarone hydrochloride 50 MG/ML Prefilled Syringe,Drug,16
+medications,RxNorm,849574,Naproxen sodium 220 MG Oral Tablet,1115171,naproxen sodium 220 MG Oral Tablet,Drug,276
+medications,RxNorm,855332,Warfarin Sodium 5 MG Oral Tablet,40163554,warfarin sodium 5 MG Oral Tablet,Drug,1278
+medications,RxNorm,856980,Acetaminophen/Hydrocodone,40162603,acetaminophen 300 MG / hydrocodone bitartrate 10 MG Oral Tablet,Drug,2
+medications,RxNorm,856987,Acetaminophen 300 MG / HYDROcodone Bitartrate 5 MG Oral Tablet,40162606,acetaminophen 300 MG / hydrocodone bitartrate 5 MG Oral Tablet,Drug,88
+medications,RxNorm,857005,Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet,40162522,acetaminophen 325 MG / hydrocodone bitartrate 7.5 MG Oral Tablet,Drug,24
+medications,RxNorm,860975,24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet,40163924,24 HR metformin hydrochloride 500 MG Extended Release Oral Tablet,Drug,2895
+medications,RxNorm,861467,Meperidine Hydrochloride 50 MG Oral Tablet,40165015,meperidine hydrochloride 50 MG Oral Tablet,Drug,41
+medications,RxNorm,865098,Insulin Lispro 100 UNT/ML Injectable Solution [Humalog],40166274,insulin lispro 100 UNT/ML Injectable Solution [Humalog],Drug,232
+medications,RxNorm,895994,120 ACTUAT Fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler,40169216,120 ACTUAT fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler,Drug,2072
+medications,RxNorm,896209,60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler,40169281,60 ACTUAT fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler,Drug,505
+medications,RxNorm,897718,Verapamil Hydrochloride 40 MG,40171902,verapamil hydrochloride 40 MG,Drug,1259
+medications,RxNorm,904419,Alendronic acid 10 MG Oral Tablet,40173590,alendronic acid 10 MG Oral Tablet,Drug,44
+medications,RxNorm,966222,Levothyroxine Sodium 0.075 MG Oral Tablet,40174880,levothyroxine sodium 0.075 MG Oral Tablet,Drug,11
+medications,RxNorm,978950,Natazia 28 Day Pack,40221415,{5 (dienogest 2 MG / estradiol valerate 2 MG Oral Tablet) / 17 (dienogest 3 MG / estradiol valerate 2 MG Oral Tablet) / 2 (estradiol valerate 1 MG Oral Tablet) / 2 (estradiol valerate 3 MG Oral Tablet) / 2 (inert ingredients 1 MG Oral Tablet) } Pack [N...,Drug,84
+medications,RxNorm,996740,Memantine hydrochloride 2 MG/ML Oral Solution,40222846,memantine hydrochloride 2 MG/ML Oral Solution,Drug,7
+medications,RxNorm,997223,Donepezil hydrochloride 10 MG Oral Tablet,40223768,donepezil hydrochloride 10 MG Oral Tablet,Drug,2
+medications,RxNorm,997488,Fexofenadine hydrochloride 30 MG Oral Tablet,40223821,fexofenadine hydrochloride 30 MG Oral Tablet,Drug,33
+medications,RxNorm,997501,Fexofenadine hydrochloride 60 MG Oral Tablet,40223834,fexofenadine hydrochloride 60 MG Oral Tablet,Drug,4
+observations,LOINC,10230-1,Left ventricular Ejection fraction,3027172,Left ventricular Ejection fraction,Measurement,226
+observations,LOINC,10480-2,Estrogen+Progesterone receptor Ag [Presence] in Tissue by Immune stain,3000481,Estrogen+Progesterone receptor Ag [Presence] in Tissue by Immune stain,Measurement,3
+observations,LOINC,10834-0,Globulin [Mass/volume] in Serum by calculation,3027970,Globulin [Mass/volume] in Serum by calculation,Measurement,1927
+observations,LOINC,14959-1,Microalbumin Creatinine Ratio,3001802,Microalbumin/Creatinine [Mass Ratio] in Urine,Measurement,2265
+observations,LOINC,1742-6,Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma,3006923,Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma,Measurement,1927
+observations,LOINC,1751-7,Albumin [Mass/volume] in Serum or Plasma,3024561,Albumin [Mass/volume] in Serum or Plasma,Measurement,1927
+observations,LOINC,18262-6,Low Density Lipoprotein Cholesterol,3009966,Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay,Measurement,5264
+observations,LOINC,1920-8,Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma,3013721,Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma,Measurement,1927
+observations,LOINC,1975-2,Bilirubin.total [Mass/volume] in Serum or Plasma,3024128,Bilirubin.total [Mass/volume] in Serum or Plasma,Measurement,1927
+observations,LOINC,19926-5,FEV1/FVC,3011505,FEV1/FVC,Measurement,285
+observations,LOINC,20454-5,Protein [Presence] in Urine by Test strip,3014051,Protein [Presence] in Urine by Test strip,Measurement,716
+observations,LOINC,20505-4,Bilirubin.total [Mass/volume] in Urine by Test strip,3006513,Bilirubin.total [Mass/volume] in Urine by Test strip,Measurement,716
+observations,LOINC,20565-8,Carbon Dioxide,3014094,"Carbon dioxide, total [Moles/volume] in Blood",Measurement,6515
+observations,LOINC,20570-8,Hematocrit [Volume Fraction] of Blood,3009542,Hematocrit [Volume Fraction] of Blood,Measurement,87
+observations,LOINC,2069-3,Chloride,3018572,Chloride [Moles/volume] in Blood,Measurement,6515
+observations,LOINC,2085-9,High Density Lipoprotein Cholesterol,3007070,Cholesterol in HDL [Mass/volume] in Serum or Plasma,Measurement,5264
+observations,LOINC,2093-3,Total Cholesterol,3027114,Cholesterol [Mass/volume] in Serum or Plasma,Measurement,5264
+observations,LOINC,21000-5,RDW - Erythrocyte distribution width Auto (RBC) [Entitic vol],3015182,Erythrocyte distribution width [Entitic volume] by Automated count,Measurement,81
+observations,LOINC,21000-5,Erythrocyte distribution width [Entitic volume] by Automated count,3015182,Erythrocyte distribution width [Entitic volume] by Automated count,Measurement,2558
+observations,LOINC,21905-5,Primary tumor.clinical [Class] Cancer,3008841,Primary tumor.clinical [Class] Cancer,Measurement,11
+observations,LOINC,21906-3,Regional lymph nodes.clinical [Class] Cancer,3007727,Regional lymph nodes.clinical [Class] Cancer,Measurement,11
+observations,LOINC,21907-1,Distant metastases.clinical [Class] Cancer,3006575,Distant metastases.clinical [Class] Cancer,Measurement,11
+observations,LOINC,21908-9,Stage group.clinical Cancer,3022698,Stage group.clinical Cancer,Measurement,21
+observations,LOINC,21924-6,Tumor marker Cancer,3024717,Tumor marker Cancer,Measurement,1
+observations,LOINC,2339-0,Glucose,3000483,Glucose [Mass/volume] in Blood,Measurement,6515
+observations,LOINC,2514-8,Ketones [Presence] in Urine by Test strip,3035350,Ketones [Presence] in Urine by Test strip,Measurement,716
+observations,LOINC,25428-4,Glucose [Presence] in Urine by Test strip,3009261,Glucose [Presence] in Urine by Test strip,Measurement,716
+observations,LOINC,2571-8,Triglycerides,3022192,Triglyceride [Mass/volume] in Serum or Plasma,Measurement,5264
+observations,LOINC,2708-6,Oxygen saturation in Arterial blood,3016502,Oxygen saturation in Arterial blood,Measurement,61
+observations,LOINC,28245-9,Abuse Status [OMAHA],3037141,Abuse Status [OMAHA],Observation,83
+observations,LOINC,2857-1,Prostate specific Ag [Mass/volume] in Serum or Plasma,3013603,Prostate specific Ag [Mass/volume] in Serum or Plasma,Measurement,135
+observations,LOINC,2885-2,Protein [Mass/volume] in Serum or Plasma,3020630,Protein [Mass/volume] in Serum or Plasma,Measurement,1927
+observations,LOINC,29463-7,Body Weight,3025315,Body weight,Measurement,12552
+observations,LOINC,2947-0,Sodium,3000285,Sodium [Moles/volume] in Blood,Measurement,6515
+observations,LOINC,3016-3,Thyrotropin [Units/volume] in Serum or Plasma,3009201,Thyrotropin [Units/volume] in Serum or Plasma,Measurement,7
+observations,LOINC,3024-7,Thyroxine (T4) free [Mass/volume] in Serum or Plasma,3008598,Thyroxine (T4) free [Mass/volume] in Serum or Plasma,Measurement,7
+observations,LOINC,32167-9,Clarity of Urine,3008204,Clarity of Urine,Measurement,716
+observations,LOINC,32207-3,Platelet distribution width [Entitic volume] in Blood by Automated count,3002736,Platelet distribution width [Entitic volume] in Blood by Automated count,Measurement,2639
+observations,LOINC,32465-7,Physical findings of Prostate,3014902,Physical findings of Prostate,Measurement,135
+observations,LOINC,32623-1,Platelet mean volume [Entitic volume] in Blood by Automated count,3043111,Platelet mean volume [Entitic volume] in Blood by Automated count,Measurement,2639
+observations,LOINC,33728-7,Size.maximum dimension in Tumor,3046581,Size.maximum dimension in Tumor,Measurement,11
+observations,LOINC,33756-8,Polyp size greatest dimension by CAP cancer protocols,3030315,Polyp size greatest dimension,Measurement,61
+observations,LOINC,33762-6,NT-proBNP,3029187,Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma,Measurement,57
+observations,LOINC,38265-5,DXA [T-score] Bone density,3049273,DXA Radius and Ulna [T-score] Bone density,Measurement,84
+observations,LOINC,38483-4,Creatinine,3051825,Creatinine [Mass/volume] in Blood,Measurement,6515
+observations,LOINC,39156-5,Body Mass Index,3038553,Body mass index (BMI) [Ratio],Measurement,11451
+observations,LOINC,44667-4,Site of distant metastasis in Breast tumor,3046523,Site of distant metastasis in Breast tumor,Measurement,10
+observations,LOINC,4544-3,Hematocrit [Volume Fraction] of Blood by Automated count,3023314,Hematocrit [Volume Fraction] of Blood by Automated count,Measurement,2558
+observations,LOINC,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,3004410,Hemoglobin A1c/Hemoglobin.total in Blood,Measurement,4519
+observations,LOINC,46240-8,History of Hospitalizations+Outpatient visits,3051031,History of Hospitalizations+Outpatient visits Narrative,Observation,83
+observations,LOINC,46288-7,US Guidance for biopsy of Prostate,3051673,US Guidance for biopsy of Prostate,Procedure,37
+observations,LOINC,49765-1,Calcium,3032503,Calcium [Mass/volume] in Blood,Measurement,6515
+observations,LOINC,55277-8,HIV status,40758406,HIV status,Observation,83
+observations,LOINC,5767-9,Odor of Urine,3007876,Appearance of Urine,Measurement,716
+observations,LOINC,5767-9,Appearance of Urine,3007876,Appearance of Urine,Measurement,716
+observations,LOINC,5770-3,Bilirubin.total [Presence] in Urine by Test strip,3018834,Bilirubin.total [Presence] in Urine by Test strip,Measurement,716
+observations,LOINC,5778-6,Color of Urine,3027162,Color of Urine,Measurement,716
+observations,LOINC,57905-2,Hemoglobin.gastrointestinal [Presence] in Stool by Immunologic method,40761014,Hemoglobin.gastrointestinal.lower [Presence] in Stool by Immunoassay --1st specimen,Measurement,61
+observations,LOINC,5792-7,Glucose [Mass/volume] in Urine by Test strip,3024629,Glucose [Mass/volume] in Urine by Test strip,Measurement,716
+observations,LOINC,5794-3,Hemoglobin [Presence] in Urine by Test strip,3011397,Hemoglobin [Presence] in Urine by Test strip,Measurement,716
+observations,LOINC,5797-6,Ketones [Mass/volume] in Urine by Test strip,3023539,Ketones [Mass/volume] in Urine by Test strip,Measurement,716
+observations,LOINC,5799-2,Leukocyte esterase [Presence] in Urine by Test strip,3000348,Leukocyte esterase [Presence] in Urine by Test strip,Measurement,716
+observations,LOINC,5802-4,Nitrite [Presence] in Urine by Test strip,3021601,Nitrite [Presence] in Urine by Test strip,Measurement,716
+observations,LOINC,5803-2,pH of Urine by Test strip,3022621,pH of Urine by Test strip,Measurement,716
+observations,LOINC,5804-0,Protein [Mass/volume] in Urine by Test strip,3005897,Protein [Mass/volume] in Urine by Test strip,Measurement,716
+observations,LOINC,5811-5,Specific gravity of Urine by Test strip,3000330,Specific gravity of Urine by Test strip,Measurement,716
+observations,LOINC,59557-9,Treatment status Cancer,40762619,Treatment status Cancer,Measurement,10
+observations,LOINC,59576-9,Body mass index (BMI) [Percentile] Per age and gender,40762638,Body mass index (BMI) [Percentile] Per age and sex,Measurement,2900
+observations,LOINC,6075-6,Cladosporium herbarum IgE Ab in Serum,3005136,Cladosporium herbarum IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6082-2,Codfish IgE Ab in Serum,3000876,Codfish IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6085-5,Common Ragweed IgE Ab in Serum,3001247,Common Ragweed IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6095-4,American house dust mite IgE Ab in Serum,3036780,American house dust mite IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6106-9,Egg white IgE Ab in Serum,3014599,Egg white IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6158-0,Latex IgE Ab in Serum,3019406,Latex IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6189-5,White oak IgE Ab in Serum,3006734,White Oak IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6206-7,Peanut IgE Ab in Serum,3012494,Peanut IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6246-3,Shrimp IgE Ab in Serum,3021226,Shrimp IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6248-9,Soybean IgE Ab in Serum,3015076,Soybean IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6273-7,Walnut IgE Ab in Serum,3006451,Walnut IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6276-0,Wheat IgE Ab in Serum,3027231,Wheat IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6298-4,Potassium,3005456,Potassium [Moles/volume] in Blood,Measurement,6515
+observations,LOINC,6299-2,Urea Nitrogen,3004295,Urea nitrogen [Mass/volume] in Blood,Measurement,6515
+observations,LOINC,63513-6,Are you covered by health insurance or some other kind of health care plan [PhenX],40766240,Are you covered by health insurance or some other kind of health care plan [PhenX],Observation,83
+observations,LOINC,66519-0,Percentage area affected by eczema Head and Neck,40769179,Percentage area affected by eczema Head and Neck [PhenX],Measurement,5
+observations,LOINC,66524-0,Percentage area affected by eczema Upper extremitiy - bilateral,40769184,Percentage area affected by eczema Upper extremity - bilateral [PhenX],Measurement,5
+observations,LOINC,66529-9,Percentage area affected by eczema Trunk,40769189,Percentage area affected by eczema Trunk [PhenX],Measurement,5
+observations,LOINC,66534-9,Percentage area affected by eczema Lower extremitiy - bilateral,40769194,Percentage area affected by eczema Lower extremity - bilateral [PhenX],Measurement,5
+observations,LOINC,6690-2,WBC Auto (Bld) [#/Vol],3000905,Leukocytes [#/volume] in Blood by Automated count,Measurement,81
+observations,LOINC,6690-2,Leukocytes [#/volume] in Blood by Automated count,3000905,Leukocytes [#/volume] in Blood by Automated count,Measurement,2558
+observations,LOINC,6768-6,Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma,3035995,Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma,Measurement,1927
+observations,LOINC,6833-8,Cat dander IgE Ab in Serum,3023430,Cat dander IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,6844-5,Honey bee IgE Ab in Serum,3020655,Honey bee IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,69453-9,Cause of Death [US Standard Certificate of Death],40771960,Cause of death [US Standard Certificate of Death],Observation,16
+observations,LOINC,718-7,Hemoglobin [Mass/volume] in Blood,3000963,Hemoglobin [Mass/volume] in Blood,Measurement,2645
+observations,LOINC,71802-3,Housing status,42869557,Housing status,Observation,83
+observations,LOINC,72106-8,Total score [MMSE],42869860,Total score [MMSE],Observation,77
+observations,LOINC,72166-2,Tobacco smoking status NHIS,43054909,Tobacco smoking status,Observation,12552
+observations,LOINC,72514-3,Pain severity - 0-10 verbal numeric rating [Score] - Reported,43055141,Pain severity - 0-10 verbal numeric rating [Score] - Reported,Measurement,16820
+observations,LOINC,7258-7,Cow milk IgE Ab in Serum,3001488,Cow milk IgE Ab [Units/volume] in Serum,Measurement,78
+observations,LOINC,74006-8,Weight difference [Mass difference] --pre dialysis - post dialysis,44786664,Weight difference [Mass difference] --pre dialysis - post dialysis,Measurement,3388
+observations,LOINC,75443-2,Mental health Outpatient Note,46235010,Mental health Outpatient Note,Observation,51
+observations,LOINC,76690-7,Sexual orientation,46235214,Sexual orientation,Observation,83
+observations,LOINC,77606-2,Weight-for-length Per age and sex,46236327,Weight-for-length Per age and sex,Measurement,1615
+observations,LOINC,777-3,Platelets [#/volume] in Blood by Automated count,3024929,Platelets [#/volume] in Blood by Automated count,Measurement,2639
+observations,LOINC,785-6,MCH [Entitic mass] by Automated count,3012030,MCH [Entitic mass] by Automated count,Measurement,2639
+observations,LOINC,786-4,MCHC [Mass/volume] by Automated count,3009744,MCHC [Mass/volume] by Automated count,Measurement,2639
+observations,LOINC,787-2,MCV [Entitic volume] by Automated count,3023599,MCV [Entitic volume] by Automated count,Measurement,2639
+observations,LOINC,789-8,Erythrocytes [#/volume] in Blood by Automated count,3020416,Erythrocytes [#/volume] in Blood by Automated count,Measurement,2558
+observations,LOINC,789-8,RBC Auto (Bld) [#/Vol],3020416,Erythrocytes [#/volume] in Blood by Automated count,Measurement,81
+observations,LOINC,8302-2,Body Height,3036277,Body height,Measurement,12552
+observations,LOINC,8310-5,Body temperature,3020891,Body temperature,Measurement,799
+observations,LOINC,8462-4,Diastolic Blood Pressure,3012888,Diastolic blood pressure,Measurement,12963
+observations,LOINC,8480-6,Systolic Blood Pressure,3004249,Systolic blood pressure,Measurement,12963
+observations,LOINC,85318-4,HER2 [Presence] in Breast cancer specimen by FISH,36203113,ERBB2 gene duplication [Presence] in Breast cancer specimen by FISH,Measurement,11
+observations,LOINC,85319-2,HER2 [Presence] in Breast cancer specimen by Immune stain,36203114,HER2 [Presence] in Breast cancer specimen by Immune stain,Measurement,11
+observations,LOINC,85337-4,Estrogen receptor Ag [Presence] in Breast cancer specimen by Immune stain,36203168,Estrogen receptor Ag [Presence] in Breast cancer specimen by Immune stain,Measurement,11
+observations,LOINC,85339-0,Progesterone receptor Ag [Presence] in Breast cancer specimen by Immune stain,36203170,Progesterone receptor Ag [Presence] in Breast cancer specimen by Immune stain,Measurement,11
+observations,LOINC,85343-2,Lymph nodes with macrometastases [#] in Cancer specimen by Light microscopy,36203174,Lymph nodes with macrometastases [#] in Cancer specimen by Light microscopy,Measurement,4
+observations,LOINC,85344-0,Lymph nodes with micrometastases [#] in Cancer specimen by Light microscopy,36203175,Lymph nodes with micrometastases [#] in Cancer specimen by Light microscopy,Measurement,2
+observations,LOINC,85352-3,Lymph nodes with isolated tumor cells [#] in Cancer specimen by Light microscopy,36203183,Lymph nodes with isolated tumor cells [#] in Cancer specimen by Light microscopy,Measurement,5
+observations,LOINC,88040-1,Response to cancer treatment,36305408,Response to cancer treatment,Observation,55
+observations,LOINC,8867-4,Heart rate,3027018,Heart rate,Measurement,12552
+observations,LOINC,9279-1,Respiratory rate,3024171,Respiratory rate,Measurement,12552
+observations,LOINC,9843-4,Head Occipital-frontal circumference,3000053,Head Occipital-frontal circumference,Measurement,1615
+procedures,SNOMED,10383002,Counseling for termination of pregnancy,4015590,Counseling for termination of pregnancy,Procedure,88
+procedures,SNOMED,104091002,Hemoglobin / Hematocrit / Platelet count,4015052,"Hemogram, automated, with RBC, WBC, Hgb, Hct, Indices, Platelet count, and manual WBC differential",Measurement,602
+procedures,SNOMED,104326007,Measurement of Varicella-zoster virus antibody,4018595,Measurement of Varicella-zoster virus antibody,Measurement,307
+procedures,SNOMED,104375008,Hepatitis C antibody test,4018603,"Hepatitis C antibody, confirmatory test",Measurement,307
+procedures,SNOMED,104435004,Screening for occult blood in feces (procedure),4018619,Screening for occult blood in feces,Measurement,61
+procedures,SNOMED,108290001,Radiation oncology AND/OR radiotherapy (procedure),4029715,Radiation oncology AND/OR radiotherapy,Procedure,34
+procedures,SNOMED,112001000119100,positive screening for depression on phq9,43021839,Positive screening for depression on PHQ-9 (Patient Health Questionnaire 9),Condition,5
+procedures,SNOMED,112001000119100,positive screening for PHQ-9,43021839,Positive screening for depression on PHQ-9 (Patient Health Questionnaire 9),Condition,1
+procedures,SNOMED,112011000119102,negative screening for depression on phq9,43020419,Negative screening for depression on PHQ-9 (Patient Health Questionnaire 9),Condition,1
+procedures,SNOMED,112790001,Nasal sinus endoscopy (procedure),4010253,Nasal sinus endoscopy,Procedure,6
+procedures,SNOMED,11466000,Cesarean section,4015701,Cesarean section,Procedure,42
+procedures,SNOMED,117010004,Urine culture,4024509,Urine culture,Measurement,307
+procedures,SNOMED,117015009,Throat culture (procedure),4024958,Throat culture,Measurement,316
+procedures,SNOMED,118001005,Streptococcus pneumoniae group B antigen test,4304821,Streptococcus pneumoniae group B antigen assay,Measurement,271
+procedures,SNOMED,122548005,Biopsy of breast (procedure),4047494,Biopsy of breast,Procedure,11
+procedures,SNOMED,127783003,Spirometry (procedure),4133840,Spirometry,Measurement,285
+procedures,SNOMED,14768001,Peripheral blood smear interpretation,4033233,Peripheral blood smear interpretation,Measurement,81
+procedures,SNOMED,15081005,Pulmonary rehabilitation (regime/therapy),4035793,Pulmonary rehabilitation,Procedure,111
+procedures,SNOMED,1571000087109,Ultrasonography of bilateral breasts (procedure),42535066,Ultrasonography of bilateral breasts,Procedure,7
+procedures,SNOMED,162676008,Brief general examination (procedure),4037675,Brief general examination,Procedure,81
+procedures,SNOMED,165829005,Gonorrhea infection test,4014117,Gonorrhea infection titer test,Measurement,307
+procedures,SNOMED,167995008,Sputum microscopy (procedure),4055982,Sputum microscopy,Procedure,2
+procedures,SNOMED,169230002,Ultrasound scan for fetal viability,4060626,Ultrasound scan for fetal viability,Procedure,474
+procedures,SNOMED,169553002,Insertion of subcutaneous contraceptive,4059978,Insertion of subcutaneous contraceptive,Procedure,113
+procedures,SNOMED,169673001,Antenatal RhD antibody screening,4060266,Antenatal RhD antibody screening,Measurement,42
+procedures,SNOMED,171207006,Depression screening,4064377,Depression screening,Measurement,468
+procedures,SNOMED,171231001,Asthma screening,4062501,Asthma screening,Measurement,14
+procedures,SNOMED,173160006,Diagnostic fiberoptic bronchoscopy (procedure),4068785,Diagnostic fiberoptic bronchoscopy,Procedure,2
+procedures,SNOMED,177157003,Spontaneous breech delivery,4073422,Spontaneous breech delivery,Procedure,2
+procedures,SNOMED,180207008,Intravenous blood transfusion of packed cells (procedure),4108705,Intravenous blood transfusion of packed cells,Procedure,6
+procedures,SNOMED,180256009,Subcutaneous immunotherapy,4107731,Subcutaneous immunotherapy,Procedure,1497
+procedures,SNOMED,180325003,Electrical cardioversion,4078793,Direct current cardioversion,Procedure,981
+procedures,SNOMED,18286008,Catheter ablation of tissue of heart,4057420,Catheter ablation of tissue of heart,Procedure,266
+procedures,SNOMED,183856001,Referral to hypertension clinic,4085017,Referral to hypertension clinic,Observation,9
+procedures,SNOMED,18946005,Epidural anesthesia,4078199,Epidural anesthesia,Procedure,63
+procedures,SNOMED,225158009,Auscultation of the fetal heart,4075363,Auscultation of the fetal heart,Procedure,2705
+procedures,SNOMED,22523008,Vasectomy,4330583,Vasectomy,Procedure,5
+procedures,SNOMED,228557008,Cognitive and behavioral therapy,4043071,Cognitive and behavioral therapy,Procedure,266
+procedures,SNOMED,232717009,Coronary artery bypass grafting,4336464,Coronary artery bypass graft,Procedure,22
+procedures,SNOMED,23426006,Measurement of respiratory function (procedure),4052083,Measurement of respiratory function,Measurement,288
+procedures,SNOMED,234262008,Excision of axillary lymph node (procedure),4120961,Excision of axillary lymph node,Procedure,3
+procedures,SNOMED,236931002,Methotrexate injection into tubal pregnancy,4127235,Methotrexate injection into tubal pregnancy,Procedure,6
+procedures,SNOMED,236974004,Instrumental delivery,4128031,Instrumental delivery,Procedure,17
+procedures,SNOMED,237001001,Augmentation of labor,4127260,Augmentation of labor,Procedure,30
+procedures,SNOMED,241055006,Mammogram - symptomatic (procedure),4081880,Mammogram - symptomatic,Procedure,6
+procedures,SNOMED,241615005,Magnetic resonance imaging of breast (procedure),4082984,MRI of breast,Procedure,4
+procedures,SNOMED,24623002,Screening mammography (procedure),4077697,Screening mammography,Measurement,5
+procedures,SNOMED,252160004,Standard pregnancy test,4091461,Standard pregnancy test,Measurement,474
+procedures,SNOMED,265764009,Renal dialysis (procedure),4146536,Renal dialysis,Procedure,3389
+procedures,SNOMED,268556000,Urine screening for glucose,4149386,Urine screening for glucose,Measurement,295
+procedures,SNOMED,269828009,Syphilis infection test,4151408,Syphilis infectious titer test,Measurement,307
+procedures,SNOMED,269911007,Sputum examination (procedure),4151422,Sputum examination,Procedure,113
+procedures,SNOMED,271442007,Fetal anatomy study,4150653,Fetal anatomy study,Procedure,298
+procedures,SNOMED,274031008,Rectal polypectomy,4166761,Rectal polypectomy,Procedure,77
+procedures,SNOMED,274474001,Bone immobilization,4170947,Bone immobilization,Procedure,131
+procedures,SNOMED,274804006,Evaluation of uterine fundal height,4168236,Evaluation of uterine fundal height,Procedure,2705
+procedures,SNOMED,275833003,Alpha-fetoprotein test,4078285,Alpha-fetoprotein test - antenatal,Measurement,298
+procedures,SNOMED,28163009,Skin test for tuberculosis,4102154,"Skin test for tuberculosis, Tine test",Measurement,307
+procedures,SNOMED,287664005,Bilateral tubal ligation,4117038,Bilateral tubal ligation,Procedure,26
+procedures,SNOMED,288086009,Suture open wound,4125906,Suture open wound,Procedure,183
+procedures,SNOMED,301807007,Removal of subcutaneous contraceptive,4199276,Removal of subcutaneous contraceptive,Procedure,67
+procedures,SNOMED,305428000,Admission to orthopedic department,4139064,Admission to orthopedic department,Observation,35
+procedures,SNOMED,305433001,Admission to trauma surgery department,4139065,Admission to trauma surgery department,Observation,1
+procedures,SNOMED,310861008,Chlamydia antigen test,4149631,Chlamydia antigen test,Measurement,307
+procedures,SNOMED,311791003,Information gathering (procedure),4210433,Information gathering,Observation,83
+procedures,SNOMED,31208007,Medical induction of labor,4150970,Medical induction of labor,Procedure,40
+procedures,SNOMED,312681000,Bone density scan (procedure),4195803,Bone density scan,Procedure,110
+procedures,SNOMED,313191000,Injection of adrenaline,4197460,Injection of epinephrine,Procedure,19
+procedures,SNOMED,31676001,Human immunodeficiency virus antigen test,4136494,HIV antigen test,Measurement,307
+procedures,SNOMED,33195004,Teleradiotherapy procedure (procedure),4141448,Teleradiotherapy procedure,Procedure,102
+procedures,SNOMED,35025007,Manual pelvic examination (procedure),4146053,Manual pelvic examination,Procedure,119
+procedures,SNOMED,367336001,Chemotherapy (procedure),4273629,Chemotherapy,Procedure,88
+procedures,SNOMED,384700001,Injection of tetanus antitoxin,4293740,Injection of tetanus antitoxin,Procedure,38
+procedures,SNOMED,385798007,Radiation therapy care (regime/therapy),4301466,Radiation therapy care,Observation,34
+procedures,SNOMED,386394001,Pregnancy termination care,4302270,Pregnancy termination care,Observation,88
+procedures,SNOMED,387607004,Construction of diverting colostomy,4306061,Construction of diverting colostomy,Procedure,1
+procedures,SNOMED,387685009,Surgical manipulation of shoulder joint,4301346,Surgical manipulation of shoulder joint,Procedure,2
+procedures,SNOMED,392021009,Lumpectomy of breast (procedure),4213045,Lumpectomy of breast,Procedure,6
+procedures,SNOMED,395123002,Urine screening test for diabetes,4191851,Urine screening test for diabetes,Measurement,307
+procedures,SNOMED,395142003,Allergy screening test,4191853,Allergy screening test,Procedure,78
+procedures,SNOMED,396487001,Sentinel lymph node biopsy (procedure),4263386,Sentinel lymph node biopsy,Procedure,3
+procedures,SNOMED,398171003,Hearing examination (procedure),4134565,Hearing examination,Procedure,328
+procedures,SNOMED,399014008,Vaccination for diphtheria  pertussis  and tetanus,4163708,"Administration of diphtheria, pertussis, and tetanus vaccine",Procedure,295
+procedures,SNOMED,399208008,Chest X-ray,4163872,Plain chest X-ray,Procedure,17
+procedures,SNOMED,399208008,Plain chest X-ray (procedure),4163872,Plain chest X-ray,Procedure,130
+procedures,SNOMED,399208008,Plain chest X-ray,4163872,Plain chest X-ray,Procedure,61
+procedures,SNOMED,40701008,Echocardiography (procedure),4230911,Echocardiography,Procedure,68
+procedures,SNOMED,410006001,Digital examination of rectum,4254766,Digital examination of rectum,Procedure,135
+procedures,SNOMED,415070008,Percutaneous coronary intervention,4216130,Percutaneous coronary intervention,Procedure,22
+procedures,SNOMED,415300000,Review of systems (procedure),4187458,Review of systems,Procedure,81
+procedures,SNOMED,418891003,Computed tomography of chest and abdomen,4302356,CT of chest and abdomen,Procedure,15
+procedures,SNOMED,430193006,Medication Reconciliation (procedure),4326177,Medication Reconciliation,Procedure,5632
+procedures,SNOMED,43060002,Intravenous injection (procedure),4181778,Intravenous injection,Procedure,2
+procedures,SNOMED,43075005,Partial resection of colon,4181781,Partial resection of colon,Procedure,14
+procedures,SNOMED,432231006,Fine needle aspiration biopsy of lung (procedure),4331248,Fine needle aspiration biopsy of lung,Procedure,5
+procedures,SNOMED,433112001,Percutaneous mechanical thrombectomy of portal vein using fluoroscopic guidance,4202451,Percutaneous mechanical thrombectomy of portal vein using fluoroscopic guidance,Procedure,30
+procedures,SNOMED,433114000,Human epidermal growth factor receptor 2 gene detection by immunohistochemistry (procedure),4161390,Human epidermal growth factor receptor 2 gene detection by immunohistochemistry,Measurement,11
+procedures,SNOMED,434363004,Human epidermal growth factor receptor 2 gene detection by fluorescence in situ hybridization (procedure),4200764,Human epidermal growth factor receptor 2 gene detection by fluorescence in situ hybridization,Measurement,11
+procedures,SNOMED,443497002,Excision of sentinel lymph node (procedure),40481912,Excision of sentinel lymph node,Procedure,3
+procedures,SNOMED,443529005,Screening for chromosomal aneuploidy in prenatal amniotic fluid,40481948,Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using FISH screening technique,Procedure,307
+procedures,SNOMED,445912000,Excision of fallopian tube and surgical removal of ectopic pregnancy,40493226,Excision of fallopian tube and surgical removal of ectopic pregnancy,Procedure,7
+procedures,SNOMED,44608003,Blood typing  RH typing,4258677,Blood group typing,Measurement,307
+procedures,SNOMED,447365002,Insertion of biventricular implantable cardioverter defibrillator,40492359,Insertion of biventricular implantable cardioverter defibrillator,Procedure,16
+procedures,SNOMED,46706006,Replacement of contraceptive intrauterine device,4186930,Replacement of intrauterine contraceptive device,Procedure,85
+procedures,SNOMED,47758006,Hepatitis B Surface Antigen Measurement,4168615,Hepatitis B surface antigen measurement,Measurement,307
+procedures,SNOMED,51116004,RhD passive immunization,4199458,Passive immunization,Procedure,115
+procedures,SNOMED,54550000,Seizure Count Cerebral Cortex Electroencephalogram (EEG),4181917,Electroencephalogram,Procedure,33
+procedures,SNOMED,5880005,Physical exam following abortion,4240345,Physical examination,Procedure,88
+procedures,SNOMED,5880005,Physical examination,4240345,Physical examination,Procedure,89
+procedures,SNOMED,5880005,Physical examination of mother,4240345,Physical examination,Procedure,307
+procedures,SNOMED,5880005,Physical examination following birth,4240345,Physical examination,Procedure,291
+procedures,SNOMED,65200003,Insertion of intrauterine contraceptive device,4275113,Insertion of intrauterine contraceptive device,Procedure,147
+procedures,SNOMED,65546002,Extraction of wisdom tooth,4276519,Extraction of wisdom tooth,Procedure,87
+procedures,SNOMED,65575008,Biopsy of prostate,4278515,Biopsy of prostate,Procedure,37
+procedures,SNOMED,68254000,Removal of intrauterine device,4238715,Removal of intrauterine device,Procedure,84
+procedures,SNOMED,69031006,Excision of breast tissue (procedure),4286804,Excision of breast tissue,Procedure,5
+procedures,SNOMED,698354004,Magnetic resonance imaging for measurement of brain volume (procedure),44784284,Magnetic resonance imaging for measurement of brain volume,Procedure,15
+procedures,SNOMED,699253003,Surgical manipulation of joint of knee,44783196,Surgical manipulation of joint of knee,Procedure,22
+procedures,SNOMED,703423002,Combined chemotherapy and radiation therapy (procedure),45766298,Combined chemotherapy and radiation therapy,Procedure,655
+procedures,SNOMED,714812005,Induced termination of pregnancy,37018340,Induced termination of pregnancy,Procedure,88
+procedures,SNOMED,71651007,Mammography (procedure),4324693,Mammography,Procedure,135
+procedures,SNOMED,73761001,Colonoscopy,4249893,Colonoscopy,Procedure,527
+procedures,SNOMED,76164006,Biopsy of colon,4294513,Biopsy of colon,Procedure,6
+procedures,SNOMED,76601001,Intramuscular injection,4295880,Intramuscular injection,Procedure,1324
+procedures,SNOMED,80146002,Appendectomy,4198190,Appendectomy,Procedure,9
+procedures,SNOMED,85548006,Episiotomy,4311671,Episiotomy,Procedure,71
+procedures,SNOMED,88039007,Transplant of lung (procedure),4337138,Transplant of lung,Procedure,3
+procedures,SNOMED,90226004,Cytopathology procedure  preparation of smear  genital source,4234541,"Cytopathology procedure, preparation of smear, genital source",Procedure,307
+procedures,SNOMED,90226004,Cytopathology procedure  preparation of smear  genital source (procedure),4234541,"Cytopathology procedure, preparation of smear, genital source",Procedure,119
+procedures,SNOMED,90470006,Prostatectomy,4235738,Prostatectomy,Procedure,17
+procedures,SNOMED,91602002,Thoracentesis (procedure),4240305,Thoracentesis,Procedure,6

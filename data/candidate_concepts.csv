@@ -1,0 +1,1218 @@
+concept_id,concept_name,domain_id,vocabulary_id,concept_class_id
+4002575,Suicide precautions,Procedure,SNOMED,Procedure
+4008008,Eggs (edible),Observation,SNOMED,Substance
+4013010,Administration of intravenous fluids,Procedure,SNOMED,Procedure
+4014024,Heparin therapy,Procedure,SNOMED,Procedure
+4015590,Counseling for termination of pregnancy,Procedure,SNOMED,Procedure
+4015052,"Hemogram, automated, with RBC, WBC, Hgb, Hct, Indices, Platelet count, and manual WBC differential",Measurement,SNOMED,Procedure
+4015189,Microbial culture of sputum,Measurement,SNOMED,Procedure
+4018595,Measurement of Varicella-zoster virus antibody,Measurement,SNOMED,Procedure
+4018603,"Hepatitis C antibody, confirmatory test",Measurement,SNOMED,Procedure
+4018619,Screening for occult blood in feces,Measurement,SNOMED,Procedure
+260139,Acute bronchitis,Condition,SNOMED,Clinical Finding
+4022661,Housing problem,Observation,SNOMED,Clinical Finding
+4029702,Physician visit with evaluation AND/OR management service,Observation,SNOMED,Procedure
+4029715,Radiation oncology AND/OR radiotherapy,Procedure,SNOMED,Procedure
+4033731,Liquid diet,Observation,SNOMED,Clinical Finding
+79740,Overlapping malignant neoplasm of colon,Condition,SNOMED,Clinical Finding
+4001336,Concussion injury of brain,Condition,SNOMED,Clinical Finding
+40277917,Intellectual disability,Condition,SNOMED,Clinical Finding
+4008070,Latex,Observation,SNOMED,Substance
+43021839,Positive screening for depression on PHQ-9 (Patient Health Questionnaire 9),Condition,SNOMED,Clinical Finding
+43020419,Negative screening for depression on PHQ-9 (Patient Health Questionnaire 9),Condition,SNOMED,Clinical Finding
+43530622,Chronic neck pain,Condition,SNOMED,Clinical Finding
+4008261,Infection due to Pseudomonas aeruginosa,Condition,SNOMED,Clinical Finding
+4010253,Nasal sinus endoscopy,Procedure,SNOMED,Procedure
+4013354,Insertion of endotracheal tube,Procedure,SNOMED,Procedure
+4012477,Glucose tolerance test,Measurement,SNOMED,Procedure
+4012485,Interstitial brachytherapy,Procedure,SNOMED,Procedure
+4015701,Cesarean section,Procedure,SNOMED,Procedure
+37018897,Dietary Approaches to Stop Hypertension diet,Procedure,SNOMED,Procedure
+4024509,Urine culture,Measurement,SNOMED,Procedure
+4024958,Throat culture,Measurement,SNOMED,Procedure
+46270004,Increased physical activity,Condition,SNOMED,Clinical Finding
+4304821,Streptococcus pneumoniae group B antigen assay,Measurement,SNOMED,Procedure
+4041982,Diet education,Procedure,SNOMED,Procedure
+46270016,History of undergoing in utero procedure while a fetus,Observation,SNOMED,Context-dependent
+4047494,Biopsy of breast,Procedure,SNOMED,Procedure
+43530652,Chronic intractable migraine without aura,Condition,SNOMED,Clinical Finding
+4129902,Neoplasm of prostate,Condition,SNOMED,Clinical Finding
+192279,Disorder of kidney due to diabetes mellitus,Condition,SNOMED,Clinical Finding
+4132546,Traumatic brain injury,Condition,SNOMED,Clinical Finding
+4133840,Spirometry,Measurement,SNOMED,Procedure
+4134120,Cerebral palsy,Condition,SNOMED,Clinical Finding
+4029498,Seizure disorder,Condition,SNOMED,Clinical Finding
+44782746,Acute deep venous thrombosis,Condition,SNOMED,Clinical Finding
+4046550,Postoperative care,Observation,SNOMED,Procedure
+4305449,Burn care,Observation,SNOMED,Procedure
+4046554,Comfort measures,Observation,SNOMED,Procedure
+4047564,Routine antenatal care,Observation,SNOMED,Procedure
+4028665,Transfusion of plasma,Procedure,SNOMED,Procedure
+4047845,Antenatal education,Procedure,SNOMED,Procedure
+4030398,Amputation of arm through shoulder,Procedure,SNOMED,Procedure
+4030886,Intravenous infusion,Procedure,SNOMED,Procedure
+75860,Constipation,Condition,SNOMED,Clinical Finding
+4033233,Peripheral blood smear interpretation,Measurement,SNOMED,Procedure
+43530685,Proliferative retinopathy due to type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+4034691,Hospital admission for isolation,Observation,SNOMED,Procedure
+4035793,Pulmonary rehabilitation,Procedure,SNOMED,Procedure
+43530656,Nonproliferative retinopathy due to type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+40318618,Complete miscarriage,Condition,SNOMED,Clinical Finding
+42535066,Ultrasonography of bilateral breasts,Procedure,SNOMED,Procedure
+45757499,Proteinuria due to type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+4048695,Fracture of vertebral column without spinal cord injury,Condition,SNOMED,Clinical Finding
+4306084,Dislocation of hip joint,Condition,SNOMED,Clinical Finding
+375800,Dystonia,Condition,SNOMED,Clinical Finding
+4052041,Diabetic diet,Observation,SNOMED,Clinical Finding
+4053080,Social migrant,Observation,SNOMED,Clinical Finding
+4053118,Full-time employment,Observation,SNOMED,Clinical Finding
+4059634,Part-time employment,Observation,SNOMED,Clinical Finding
+4059650,Risk activity involvement,Condition,SNOMED,Clinical Finding
+4059173,Fracture of ankle,Condition,SNOMED,Clinical Finding
+4058421,H/O: upper limb amputation,Observation,SNOMED,Context-dependent
+4058850,H/O: lower limb amputation,Observation,SNOMED,Context-dependent
+4038238,Suspected lung cancer,Observation,SNOMED,Context-dependent
+4036803,General examination of patient,Procedure,SNOMED,Procedure
+4037675,Brief general examination,Procedure,SNOMED,Procedure
+4060985,Body mass index 30+ - obesity,Observation,SNOMED,Clinical Finding
+4014117,Gonorrhea infection titer test,Measurement,SNOMED,Procedure
+4040976,Behavioral therapy,Procedure,SNOMED,Procedure
+37109104,Awaiting transplantation of lung,Observation,SNOMED,Context-dependent
+4055982,Sputum microscopy,Procedure,SNOMED,Procedure
+4060626,Ultrasound scan for fetal viability,Procedure,SNOMED,Procedure
+4059978,Insertion of subcutaneous contraceptive,Procedure,SNOMED,Procedure
+4060266,Antenatal RhD antibody screening,Measurement,SNOMED,Procedure
+4015149,Postnatal visit,Observation,SNOMED,Procedure
+4062205,Allergic disorder monitoring,Observation,SNOMED,Procedure
+4062206,Allergic disorder initial assessment,Observation,SNOMED,Procedure
+4062207,Allergic disorder follow-up assessment,Observation,SNOMED,Procedure
+4062639,Meningocele,Condition,SNOMED,Clinical Finding
+4064377,Depression screening,Measurement,SNOMED,Procedure
+4062501,Asthma screening,Measurement,SNOMED,Procedure
+4064933,Urine screening,Measurement,SNOMED,Procedure
+4068785,Diagnostic fiberoptic bronchoscopy,Procedure,SNOMED,Procedure
+4066995,Fracture of vertebral column with spinal cord injury,Condition,SNOMED,Clinical Finding
+4070352,Transposition of submandibular duct,Procedure,SNOMED,Procedure
+4073422,Spontaneous breech delivery,Procedure,SNOMED,Procedure
+4074398,Cauterization of choroid plexus,Procedure,SNOMED,Procedure
+4108565,Amputation of the foot,Procedure,SNOMED,Procedure
+4108705,Intravenous blood transfusion of packed cells,Procedure,SNOMED,Procedure
+4107731,Subcutaneous immunotherapy,Procedure,SNOMED,Procedure
+4078793,Direct current cardioversion,Procedure,SNOMED,Procedure
+4057262,Hyposensitization to allergens,Procedure,SNOMED,Procedure
+4082264,Monitoring of patient,Observation,SNOMED,Procedure
+4057411,Review of medication,Procedure,SNOMED,Procedure
+4056956,Doctor stopped drugs - medical aim achieved,Observation,SNOMED,Clinical Finding
+4057420,Catheter ablation of tissue of heart,Procedure,SNOMED,Procedure
+4082728,Terminal care,Observation,SNOMED,Procedure
+4082542,Recommendation to rest,Procedure,SNOMED,Procedure
+4079768,Low salt diet education,Procedure,SNOMED,Procedure
+45757532,Every twelve hours as required,Observation,SNOMED,Qualifier Value
+4084182,Physical exercises,Observation,SNOMED,Procedure
+4079608,Anti-suicide psychotherapy,Procedure,SNOMED,Procedure
+4083133,Potential suicide care,Procedure,SNOMED,Procedure
+4084216,Admission to burn unit,Observation,SNOMED,Procedure
+4079617,Emergency hospital admission,Observation,SNOMED,Procedure
+4080059,Obstetric emergency hospital admission,Observation,SNOMED,Procedure
+4084667,Emergency hospital admission for asthma,Observation,SNOMED,Procedure
+4084675,Non-urgent orthopedic admission,Observation,SNOMED,Procedure
+4084838,Postoperative visit,Observation,SNOMED,Clinical Finding
+4081277,Inpatient stay 3 days,Observation,SNOMED,Clinical Finding
+4085017,Referral to hypertension clinic,Observation,SNOMED,Procedure
+258780,Emphysematous bronchitis,Condition,SNOMED,Clinical Finding
+4089036,Telephone encounter,Observation,SNOMED,Procedure
+4088569,Encounter for symptom,Observation,SNOMED,Procedure
+4085798,Encounter for problem,Observation,SNOMED,Procedure
+4085799,Encounter for check up,Observation,SNOMED,Procedure
+4089050,Follow-up visit,Observation,SNOMED,Procedure
+4078199,Epidural anesthesia,Procedure,SNOMED,Procedure
+441267,Cystic fibrosis,Condition,SNOMED,Clinical Finding
+4078393,Miscarriage in first trimester,Condition,SNOMED,Clinical Finding
+440086,Child attention deficit disorder,Condition,SNOMED,Clinical Finding
+4055754,Impacted molars,Condition,SNOMED,Clinical Finding
+4112343,Acute viral pharyngitis,Condition,SNOMED,Clinical Finding
+317009,Asthma,Condition,SNOMED,Clinical Finding
+4056621,Recurrent urinary tract infection,Condition,SNOMED,Clinical Finding
+137613,Eclampsia in pregnancy,Condition,SNOMED,Clinical Finding
+255891,Lupus erythematosus,Condition,SNOMED,Clinical Finding
+75036,"Localized, primary osteoarthritis of the hand",Condition,SNOMED,Clinical Finding
+40405599,Fibromyalgia,Condition,SNOMED,Clinical Finding
+193591,Meconium ileus,Condition,SNOMED,Clinical Finding
+4018483,Domiciliary or rest home patient evaluation and management,Observation,SNOMED,Procedure
+4329728,Spasticity,Condition,SNOMED,Clinical Finding
+4329041,Pain,Condition,SNOMED,Clinical Finding
+4329847,Myocardial infarction,Condition,SNOMED,Clinical Finding
+4073053,Discussion about hygiene,Procedure,SNOMED,Procedure
+4075082,Discussion about treatment,Procedure,SNOMED,Procedure
+4072733,Only received primary school education,Observation,SNOMED,Clinical Finding
+4076230,Received higher education,Observation,SNOMED,Clinical Finding
+4074924,Served in armed forces,Observation,SNOMED,Clinical Finding
+4076772,Application of moisturizer to skin,Procedure,SNOMED,Procedure
+4075363,Auscultation of the fetal heart,Procedure,SNOMED,Procedure
+4330583,Vasectomy,Procedure,SNOMED,Procedure
+4024603,Insulin regime,Procedure,SNOMED,Procedure
+4022116,Restriction of movement,Observation,SNOMED,Procedure
+4021160,Smoking cessation education,Procedure,SNOMED,Procedure
+4021192,Suicide risk assessment,Procedure,SNOMED,Procedure
+4021315,Wound care,Observation,SNOMED,Procedure
+4021336,At risk for suicide,Condition,SNOMED,Clinical Finding
+4021636,Every four hours,Observation,SNOMED,Qualifier Value
+4026063,Every four to six hours,Observation,SNOMED,Qualifier Value
+4022567,Exercises,Observation,SNOMED,Procedure
+4022270,Stress management,Procedure,SNOMED,Procedure
+4022703,Alcohol-free diet,Observation,SNOMED,Clinical Finding
+4022846,Healthy diet,Observation,SNOMED,Clinical Finding
+4043071,Cognitive and behavioral therapy,Procedure,SNOMED,Procedure
+4040783,Movement therapy,Observation,SNOMED,Procedure
+4045289,Exercise therapy,Observation,SNOMED,Procedure
+4040786,Posture training,Procedure,SNOMED,Procedure
+4045290,Stretching exercises,Observation,SNOMED,Procedure
+4040791,Exercise class,Observation,SNOMED,Procedure
+4038350,Lower limb exercises,Observation,SNOMED,Procedure
+4042358,Breathing control,Observation,SNOMED,Procedure
+4042699,Ice bath treatment,Procedure,SNOMED,Procedure
+4046708,Ice therapy,Procedure,SNOMED,Procedure
+4040258,"Rest, ice, compression and elevation treatment program",Procedure,SNOMED,Procedure
+4043241,Familial Alzheimer's disease of early onset,Condition,SNOMED,Clinical Finding
+381316,Cerebrovascular accident,Condition,SNOMED,Clinical Finding
+4043738,Hydrocephalus,Condition,SNOMED,Clinical Finding
+44790186,Delivery of rehabilitation for spinal cord injury,Procedure,SNOMED,Procedure
+439406,Allergy to animal dander,Observation,SNOMED,Clinical Finding
+4048169,Allergy to dust mite protein,Observation,SNOMED,Clinical Finding
+4048171,Perennial allergic rhinitis with seasonal variation,Condition,SNOMED,Clinical Finding
+4337611,Single lung transplant,Procedure,SNOMED,Procedure
+4336464,Coronary artery bypass graft,Procedure,SNOMED,Procedure
+4338594,Implantation of left ventricular assist device,Procedure,SNOMED,Procedure
+255848,Pneumonia,Condition,SNOMED,Clinical Finding
+4051466,Childhood asthma,Condition,SNOMED,Clinical Finding
+4052083,Measurement of respiratory function,Measurement,SNOMED,Procedure
+4120961,Excision of axillary lymph node,Procedure,SNOMED,Procedure
+4120613,Acquired coagulation disorder,Condition,SNOMED,Clinical Finding
+4124191,Insertion of oral appliance for the handicapped,Procedure,SNOMED,Procedure
+318800,Gastroesophageal reflux disease,Condition,SNOMED,Clinical Finding
+196456,Gallstone,Condition,SNOMED,Clinical Finding
+4341247,Protracted diarrhea,Condition,SNOMED,Clinical Finding
+4127235,Methotrexate injection into tubal pregnancy,Procedure,SNOMED,Procedure
+4128031,Instrumental delivery,Procedure,SNOMED,Procedure
+4127260,Augmentation of labor,Procedure,SNOMED,Procedure
+436940,Metabolic syndrome X,Condition,SNOMED,Clinical Finding
+4035415,Tear of meniscus of knee,Condition,SNOMED,Clinical Finding
+4079749,Osteoarthritis of hip,Condition,SNOMED,Clinical Finding
+4079750,Osteoarthritis of knee,Condition,SNOMED,Clinical Finding
+133834,Atopic dermatitis,Condition,SNOMED,Clinical Finding
+4081880,Mammogram - symptomatic,Procedure,SNOMED,Procedure
+4345925,Videofluoroscopy swallow,Procedure,SNOMED,Procedure
+4082984,MRI of breast,Procedure,SNOMED,Procedure
+4082839,MRI of spine,Procedure,SNOMED,Procedure
+4083236,Alcoholism counseling,Procedure,SNOMED,Procedure
+4084167,Acute allergic reaction,Condition,SNOMED,Clinical Finding
+4055248,Postoperative procedure education,Procedure,SNOMED,Procedure
+4073624,Cancer education,Procedure,SNOMED,Procedure
+4073625,Recommendation to limit sexual activity,Procedure,SNOMED,Procedure
+4072633,Weaning from mechanically assisted ventilation,Procedure,SNOMED,Procedure
+4077697,Screening mammography,Measurement,SNOMED,Procedure
+4080695,Passive conjunctival congestion,Condition,SNOMED,Clinical Finding
+4089228,Sputum finding,Condition,SNOMED,Clinical Finding
+4096715,Vomiting symptom,Condition,SNOMED,Clinical Finding
+378253,Headache,Condition,SNOMED,Clinical Finding
+4091461,Standard pregnancy test,Measurement,SNOMED,Procedure
+4099391,Urodynamic studies,Procedure,SNOMED,Procedure
+4110591,Small cell carcinoma of lung,Condition,SNOMED,Clinical Finding
+4115276,Non-small cell lung cancer,Condition,SNOMED,Clinical Finding
+4112853,Malignant tumor of breast,Condition,SNOMED,Clinical Finding
+4117479,Grass pollen,Observation,SNOMED,Substance
+4106307,Soya bean,Observation,SNOMED,Substance
+4125382,House dust mite,Observation,SNOMED,Organism
+4126216,Face mask,Device,SNOMED,Physical Object
+4129275,Continuous infusion,Observation,SNOMED,Qualifier Value
+4094814,Bullet wound,Condition,SNOMED,Clinical Finding
+4134304,Fracture subluxation of wrist,Condition,SNOMED,Clinical Finding
+4138133,Animal dander,Observation,SNOMED,Substance
+4146536,Renal dialysis,Procedure,SNOMED,Procedure
+4148273,Heat therapy,Procedure,SNOMED,Procedure
+4145649,Drug addiction therapy,Procedure,SNOMED,Procedure
+4141789,Transport problems,Observation,SNOMED,Clinical Finding
+4145802,Has a criminal record,Observation,SNOMED,Clinical Finding
+312437,Dyspnea,Condition,SNOMED,Clinical Finding
+4145808,Diarrhea symptom,Condition,SNOMED,Clinical Finding
+192450,Retention of urine,Condition,SNOMED,Clinical Finding
+4147326,Sore throat symptom,Condition,SNOMED,Clinical Finding
+4143203,Fetus with chromosomal abnormality,Condition,SNOMED,Clinical Finding
+4097246,"Controlled ventilation procedure and therapy, initiation and management",Procedure,SNOMED,Procedure
+4149386,Urine screening for glucose,Measurement,SNOMED,Procedure
+378419,Alzheimer's disease,Condition,SNOMED,Clinical Finding
+4151408,Syphilis infectious titer test,Measurement,SNOMED,Procedure
+4151422,Sputum examination,Procedure,SNOMED,Procedure
+4148755,Patient-initiated encounter,Observation,SNOMED,Procedure
+4150627,Removal of endotracheal tube,Procedure,SNOMED,Procedure
+4150653,Fetal anatomy study,Procedure,SNOMED,Procedure
+439777,Anemia,Condition,SNOMED,Clinical Finding
+4158346,Respiratory distress,Condition,SNOMED,Clinical Finding
+4166761,Rectal polypectomy,Procedure,SNOMED,Procedure
+4170947,Bone immobilization,Procedure,SNOMED,Procedure
+4168236,Evaluation of uterine fundal height,Procedure,SNOMED,Procedure
+4078285,Alpha-fetoprotein test - antenatal,Measurement,SNOMED,Procedure
+4077953,Therapy,Procedure,SNOMED,Procedure
+4132891,Chronic low back pain,Condition,SNOMED,Clinical Finding
+201965,Shock,Condition,SNOMED,Clinical Finding
+4102154,"Skin test for tuberculosis, Tine test",Measurement,SNOMED,Procedure
+4085731,Intravenous antibiotic therapy,Procedure,SNOMED,Procedure
+4155034,Laceration of forearm,Condition,SNOMED,Clinical Finding
+4152936,Laceration of thigh,Condition,SNOMED,Clinical Finding
+4113008,Laceration of hand,Condition,SNOMED,Clinical Finding
+4109685,Laceration of foot,Condition,SNOMED,Clinical Finding
+443277,Attempted suicide - suffocation,Observation,SNOMED,Clinical Finding
+443279,Attempted suicide - cut/stab,Observation,SNOMED,Clinical Finding
+443281,Suicide - suffocation,Observation,SNOMED,Clinical Finding
+435148,Suicide - firearms,Observation,SNOMED,Clinical Finding
+4117038,Bilateral tubal ligation,Procedure,SNOMED,Procedure
+4125906,Suture open wound,Procedure,SNOMED,Procedure
+4122068,Bee venom,Observation,SNOMED,Substance
+4121085,Unable to swallow saliva,Observation,SNOMED,Clinical Finding
+4128363,Kitchen practice,Observation,SNOMED,Procedure
+4162299,Autopsy examination,Procedure,SNOMED,Procedure
+4163951,Electrocardiographic procedure,Procedure,SNOMED,Procedure
+72418,Scoliosis deformity of spine,Condition,SNOMED,Clinical Finding
+4102123,Allergy to latex,Observation,SNOMED,Clinical Finding
+4116491,Escherichia coli urinary tract infection,Condition,SNOMED,Clinical Finding
+4199276,Removal of subcutaneous contraceptive,Procedure,SNOMED,Procedure
+74472,Congenital deformity of foot,Condition,SNOMED,Clinical Finding
+4114631,Ligation of salivary duct,Procedure,SNOMED,Procedure
+4120120,Hemodialysis,Procedure,SNOMED,Procedure
+4120314,Hypertriglyceridemia,Condition,SNOMED,Clinical Finding
+4125350,CT of head,Procedure,SNOMED,Procedure
+4119817,Recommendation to avoid exercise,Procedure,SNOMED,Procedure
+4128268,Psychodynamic-interpersonal psychotherapy,Procedure,SNOMED,Procedure
+4139064,Admission to orthopedic department,Observation,SNOMED,Procedure
+4123927,Admission to hospice,Observation,SNOMED,Procedure
+4128597,Admission to long stay hospital,Observation,SNOMED,Procedure
+4138933,Admission to intensive care unit,Observation,SNOMED,Procedure
+4123946,Admission to surgical department,Observation,SNOMED,Procedure
+4138948,Admission to thoracic surgery department,Observation,SNOMED,Procedure
+4138954,Admission to neurosurgical department,Observation,SNOMED,Procedure
+4139065,Admission to trauma surgery department,Observation,SNOMED,Procedure
+4144047,Every six hours,Observation,SNOMED,Qualifier Value
+4146173,Injury of tendon of the rotator cuff of shoulder,Condition,SNOMED,Clinical Finding
+4146454,Self-monitoring of blood glucose,Measurement,SNOMED,Procedure
+4149245,Rupture of patellar tendon,Condition,SNOMED,Clinical Finding
+4203722,Patient encounter procedure,Observation,SNOMED,Procedure
+4205408,Inpatient stay,Observation,SNOMED,Clinical Finding
+4205519,Death certification,Observation,SNOMED,Procedure
+4148654,Gynecology service,Observation,SNOMED,Qualifier Value
+4149631,Chlamydia antigen test,Measurement,SNOMED,Procedure
+4210417,Oral motor exercises,Observation,SNOMED,Procedure
+4210433,Information gathering,Observation,SNOMED,Procedure
+4208506,Fiberoptic endoscopic evaluation of swallowing,Procedure,SNOMED,Procedure
+4150970,Medical induction of labor,Procedure,SNOMED,Procedure
+4207466,Antenatal blood tests,Measurement,SNOMED,Procedure
+4207470,Radionuclide imaging - action,Observation,SNOMED,Qualifier Value
+4195803,Bone density scan,Procedure,SNOMED,Procedure
+4210149,Substance abuse counseling,Procedure,SNOMED,Procedure
+4197460,Injection of epinephrine,Procedure,SNOMED,Procedure
+4196262,Metastasis from malignant tumor of prostate,Condition,SNOMED,Clinical Finding
+4198454,Long term social support,Observation,SNOMED,Procedure
+4136494,HIV antigen test,Measurement,SNOMED,Procedure
+4137127,Transplantation of heart,Procedure,SNOMED,Procedure
+8715,Hospital admission,Observation,SNOMED,Procedure
+4139934,Homeless,Observation,SNOMED,Clinical Finding
+4141448,Teleradiotherapy procedure,Procedure,SNOMED,Procedure
+4142905,Fracture of rib,Condition,SNOMED,Clinical Finding
+4146053,Manual pelvic examination,Procedure,SNOMED,Procedure
+4230399,Closed fracture of hip,Condition,SNOMED,Clinical Finding
+4262136,Blighted ovum,Condition,SNOMED,Clinical Finding
+4234597,Misuses drugs,Condition,SNOMED,Clinical Finding
+4263761,Isolation of infected patient,Procedure,SNOMED,Procedure
+4180790,Malignant tumor of colon,Condition,SNOMED,Clinical Finding
+4269838,Infusion,Procedure,SNOMED,Procedure
+4273629,Chemotherapy,Procedure,SNOMED,Procedure
+4280726,Seasonal allergic rhinitis,Condition,SNOMED,Clinical Finding
+37016354,Neuropathy due to type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+4282096,"Major depression, single episode",Condition,SNOMED,Clinical Finding
+4289517,Loss of taste,Condition,SNOMED,Clinical Finding
+4283893,Sinusitis,Condition,SNOMED,Clinical Finding
+4152280,Major depressive disorder,Condition,SNOMED,Clinical Finding
+4156265,Facial laceration,Condition,SNOMED,Clinical Finding
+4158254,Health risks education,Procedure,SNOMED,Procedure
+4160368,Deep breathing and coughing exercises,Observation,SNOMED,Procedure
+4290627,Cow's milk,Observation,SNOMED,Substance
+4155973,Outpatient procedure,Procedure,SNOMED,Procedure
+4162736,Oxygen administration by mask,Procedure,SNOMED,Procedure
+4160043,Chiari malformation type II,Condition,SNOMED,Clinical Finding
+201388,Congenital uterine anomaly,Condition,SNOMED,Clinical Finding
+4242997,Cholecystectomy,Procedure,SNOMED,Procedure
+4293738,Intracavitary brachytherapy,Procedure,SNOMED,Procedure
+4293740,Injection of tetanus antitoxin,Procedure,SNOMED,Procedure
+4293157,Self-care interventions,Procedure,SNOMED,Procedure
+4300243,Postoperative complication,Condition,SNOMED,Clinical Finding
+4294911,Fracture care,Observation,SNOMED,Procedure
+4301445,Cardiac care,Observation,SNOMED,Procedure
+4294920,Coping support management,Procedure,SNOMED,Procedure
+4301466,Radiation therapy care,Observation,SNOMED,Procedure
+4301557,Mental health screening,Measurement,SNOMED,Procedure
+4301575,Dressing change management,Procedure,SNOMED,Procedure
+4296253,Dementia management,Procedure,SNOMED,Procedure
+4303315,Joint mobility exercises,Observation,SNOMED,Procedure
+4302270,Pregnancy termination care,Observation,SNOMED,Procedure
+4298279,Nutrition therapy,Procedure,SNOMED,Procedure
+4302391,Prescribed activity/exercise education,Procedure,SNOMED,Procedure
+4302402,Urinary retention care,Observation,SNOMED,Procedure
+4298386,Anticipatory guidance,Procedure,SNOMED,Procedure
+4296533,Overactivity/inattention behavior management,Procedure,SNOMED,Procedure
+4304917,Low sodium diet,Observation,SNOMED,Clinical Finding
+437663,Fever,Condition,SNOMED,Clinical Finding
+4306061,Construction of diverting colostomy,Procedure,SNOMED,Procedure
+4301346,Surgical manipulation of shoulder joint,Procedure,SNOMED,Procedure
+4301351,Surgical procedure,Procedure,SNOMED,Procedure
+195588,Cystitis,Condition,SNOMED,Clinical Finding
+4305269,Constipation care,Observation,SNOMED,Procedure
+437390,Hypoxemia,Condition,SNOMED,Clinical Finding
+4307024,Follow-up encounter,Observation,SNOMED,Procedure
+4194123,Peripherally inserted central catheter care,Procedure,SNOMED,Procedure
+4213045,Lumpectomy of breast,Procedure,SNOMED,Procedure
+4214589,Asthma follow-up,Observation,SNOMED,Procedure
+4191851,Urine screening test for diabetes,Measurement,SNOMED,Procedure
+4191853,Allergy screening test,Procedure,SNOMED,Procedure
+4262460,Every seventy two hours,Observation,SNOMED,Qualifier Value
+4263386,Sentinel lymph node biopsy,Procedure,SNOMED,Procedure
+4160024,Poor muscle tone,Condition,SNOMED,Clinical Finding
+4134565,Hearing examination,Procedure,SNOMED,Procedure
+439393,Pre-eclampsia,Condition,SNOMED,Clinical Finding
+4218389,Whiplash injury to neck,Condition,SNOMED,Clinical Finding
+4163708,"Administration of diphtheria, pertussis, and tetanus vaccine",Procedure,SNOMED,Procedure
+4163872,Plain chest X-ray,Procedure,SNOMED,Procedure
+4163874,History of myocardial infarction,Observation,SNOMED,Context-dependent
+135333,Pressure ulcer,Condition,SNOMED,Clinical Finding
+257012,Chronic sinusitis,Condition,SNOMED,Clinical Finding
+4220631,Injury of kidney,Condition,SNOMED,Clinical Finding
+4224134,General outpatient clinic admission,Observation,SNOMED,Procedure
+134438,Contact dermatitis,Condition,SNOMED,Clinical Finding
+4296204,Epidermal burn of skin,Condition,SNOMED,Clinical Finding
+4296205,Partial thickness burn,Condition,SNOMED,Clinical Finding
+4299128,Full thickness burn,Condition,SNOMED,Clinical Finding
+4229563,Injection of botulinum toxin,Procedure,SNOMED,Procedure
+4226272,Psychological assessment,Procedure,SNOMED,Procedure
+4230167,Artificial respiration,Procedure,SNOMED,Procedure
+4227391,Trauma therapy,Procedure,SNOMED,Procedure
+433125,Infection due to Staphylococcus aureus,Condition,SNOMED,Clinical Finding
+4230911,Echocardiography,Procedure,SNOMED,Procedure
+4256640,Body mass index 40+ - severely obese,Observation,SNOMED,Clinical Finding
+4248673,Physical activity target light exercise,Condition,SNOMED,Clinical Finding
+4237462,Musculoskeletal care,Observation,SNOMED,Procedure
+4248977,Psychosocial care,Observation,SNOMED,Procedure
+4254339,Substance abuse prevention education,Procedure,SNOMED,Procedure
+4248980,Substance abuse prevention management,Procedure,SNOMED,Procedure
+4254346,Chronic pain control management,Procedure,SNOMED,Procedure
+4237494,Food allergy diet,Observation,SNOMED,Clinical Finding
+4254477,Counseling,Procedure,SNOMED,Procedure
+4252705,Airborne precautions,Procedure,SNOMED,Procedure
+4248093,Personal protective equipment,Device,SNOMED,Physical Object
+4254766,Digital examination of rectum,Procedure,SNOMED,Procedure
+4251908,Screening surveillance,Observation,SNOMED,Procedure
+321042,Cardiac arrest,Condition,SNOMED,Clinical Finding
+4132649,Well child visit,Procedure,SNOMED,Procedure
+4261709,Wheat,Observation,SNOMED,Substance
+4211325,Alcohol consumption counseling,Procedure,SNOMED,Procedure
+4211508,Cardiac status is consistent with or improved from preoperative baseline,Condition,SNOMED,Clinical Finding
+4214530,Kyphosis deformity of spine,Condition,SNOMED,Clinical Finding
+4212197,Meningomyelocele,Condition,SNOMED,Clinical Finding
+4216130,Percutaneous coronary intervention,Procedure,SNOMED,Procedure
+4187458,Review of systems,Procedure,SNOMED,Procedure
+4217843,Suicide prevention,Procedure,SNOMED,Procedure
+4305398,Take at regular intervals. Complete the prescribed course unless otherwise directed,Observation,SNOMED,Qualifier Value
+4302207,Allergy to grass pollen,Observation,SNOMED,Clinical Finding
+4302356,CT of chest and abdomen,Procedure,SNOMED,Procedure
+4169610,"Do not take milk, indigestion remedies, or medicines containing iron or zinc at the same time of day as this medicine",Observation,SNOMED,Qualifier Value
+4306014,Allergy to tree pollen,Observation,SNOMED,Clinical Finding
+4304110,Allergy to mold,Observation,SNOMED,Clinical Finding
+4169137,Allergy to wheat,Observation,SNOMED,Clinical Finding
+4226121,Retinopathy due to type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+31967,Nausea,Condition,SNOMED,Clinical Finding
+4309238,Social isolation,Condition,SNOMED,Clinical Finding
+4311997,"Non-small cell carcinoma of lung, TNM stage 3",Condition,SNOMED,Clinical Finding
+4308479,"Non-small cell carcinoma of lung, TNM stage 4",Condition,SNOMED,Clinical Finding
+4172829,Limited social contact,Condition,SNOMED,Clinical Finding
+4309550,Heart failure education,Procedure,SNOMED,Procedure
+4310703,"Non-small cell carcinoma of lung, TNM stage 1",Condition,SNOMED,Clinical Finding
+4313322,Reports of violence in the environment,Observation,SNOMED,Clinical Finding
+4311447,Prenatal initial visit,Observation,SNOMED,Procedure
+4313474,Prenatal visit,Observation,SNOMED,Procedure
+4314172,"Non-small cell carcinoma of lung, TNM stage 2",Condition,SNOMED,Clinical Finding
+4139681,Allergy to dairy food,Observation,SNOMED,Clinical Finding
+4143242,Cognitive behavioral therapy by multidisciplinary team,Procedure,SNOMED,Procedure
+4140455,Home oxygen therapy,Procedure,SNOMED,Procedure
+4144583,Diabetes mellitus due to cystic fibrosis,Condition,SNOMED,Clinical Finding
+4141827,Transformed migraine,Condition,SNOMED,Clinical Finding
+762506,Assessment of substance use,Procedure,SNOMED,Procedure
+4323208,History of appendectomy,Observation,SNOMED,Context-dependent
+4178014,Repair of myelomeningocele,Procedure,SNOMED,Procedure
+4324181,History of cardiac arrest,Observation,SNOMED,Context-dependent
+4323766,History of amputation of foot,Observation,SNOMED,Context-dependent
+4180456,Monophasic defibrillation,Procedure,SNOMED,Procedure
+4323902,Lung volume reduction surgery,Procedure,SNOMED,Procedure
+4326177,Medication Reconciliation,Procedure,SNOMED,Procedure
+4181778,Intravenous injection,Procedure,SNOMED,Procedure
+4327582,Resuscitation using intravenous fluid,Procedure,SNOMED,Procedure
+4181781,Partial resection of colon,Procedure,SNOMED,Procedure
+4196006,Placing subject in prone position,Procedure,SNOMED,Procedure
+443614,Chronic kidney disease stage 1,Condition,SNOMED,Clinical Finding
+443601,Chronic kidney disease stage 2,Condition,SNOMED,Clinical Finding
+443612,Chronic kidney disease stage 4,Condition,SNOMED,Clinical Finding
+4331248,Fine needle aspiration biopsy of lung,Procedure,SNOMED,Procedure
+4202451,Percutaneous mechanical thrombectomy of portal vein using fluoroscopic guidance,Procedure,SNOMED,Procedure
+4161390,Human epidermal growth factor receptor 2 gene detection by immunohistochemistry,Measurement,SNOMED,Procedure
+443597,Chronic kidney disease stage 3,Condition,SNOMED,Clinical Finding
+4200764,Human epidermal growth factor receptor 2 gene detection by fluorescence in situ hybridization,Measurement,SNOMED,Procedure
+763174,Decreased fat diet,Procedure,SNOMED,Procedure
+434490,Chill,Condition,SNOMED,Clinical Finding
+28060,Streptococcal sore throat,Condition,SNOMED,Clinical Finding
+4235813,Postoperative follow-up visit,Observation,SNOMED,Procedure
+4206235,Behavior to prevent infection,Observation,SNOMED,Observable Entity
+4209209,Behavior to prevent sun exposure,Observation,SNOMED,Observable Entity
+201826,Type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+40480480,Endoscopic exteriorization of third ventricle,Procedure,SNOMED,Procedure
+36713251,Tree nut,Observation,SNOMED,Substance
+440925,Suicide,Observation,SNOMED,Clinical Finding
+40480160,Pathological fracture due to osteoporosis,Condition,SNOMED,Clinical Finding
+40481459,Lifestyle education regarding hypertension,Procedure,SNOMED,Procedure
+40481912,Excision of sentinel lymph node,Procedure,SNOMED,Procedure
+40481948,Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using FISH screening technique,Procedure,SNOMED,Procedure
+40478878,Cystic fibrosis 20 common mutation test,Measurement,SNOMED,Procedure
+40479422,Injury of medial collateral ligament of knee,Condition,SNOMED,Clinical Finding
+40479768,Injury of anterior cruciate ligament,Condition,SNOMED,Clinical Finding
+81151,Sprain of ankle,Condition,SNOMED,Clinical Finding
+40481087,Viral sinusitis,Condition,SNOMED,Clinical Finding
+40481520,Isolation nursing in negative pressure isolation environment,Observation,SNOMED,Procedure
+40493226,Excision of fallopian tube and surgical removal of ectopic pregnancy,Procedure,SNOMED,Procedure
+4258677,Blood group typing,Measurement,SNOMED,Procedure
+40486433,Perennial allergic rhinitis,Condition,SNOMED,Clinical Finding
+40488824,Refugee,Observation,SNOMED,Social Context
+40492359,Insertion of biventricular implantable cardioverter defibrillator,Procedure,SNOMED,Procedure
+40486537,Brachytherapy of breast,Procedure,SNOMED,Procedure
+40489429,Telemedicine consultation with patient,Observation,SNOMED,Procedure
+40489907,Sepsis due to Staphylococcus aureus,Condition,SNOMED,Clinical Finding
+40491961,Sepsis due to Pseudomonas,Condition,SNOMED,Clinical Finding
+40486164,Transfer to stepdown unit,Observation,SNOMED,Procedure
+42709996,Smokes tobacco daily,Observation,SNOMED,Clinical Finding
+765449,Assessment using PHQ-2 questionnaire,Measurement,SNOMED,Procedure
+4163971,Laparoscopic cholecystectomy,Procedure,SNOMED,Procedure
+198199,Pyelonephritis,Condition,SNOMED,Clinical Finding
+4263590,Amputation of hand,Procedure,SNOMED,Procedure
+193782,End-stage renal disease,Condition,SNOMED,Clinical Finding
+4186930,Replacement of intrauterine contraceptive device,Procedure,SNOMED,Procedure
+4188466,Ventriculoperitoneal shunt,Procedure,SNOMED,Procedure
+4188598,High risk pregnancy,Condition,SNOMED,Clinical Finding
+4188631,Head injury rehabilitation,Procedure,SNOMED,Procedure
+436676,Posttraumatic stress disorder,Condition,SNOMED,Clinical Finding
+4166224,Rupture of appendix,Condition,SNOMED,Clinical Finding
+4168615,Hepatitis B surface antigen measurement,Measurement,SNOMED,Procedure
+4168004,Burn injury,Observation,SNOMED,Morph Abnormality
+4168133,Incision of trachea,Procedure,SNOMED,Procedure
+313217,Atrial fibrillation,Condition,SNOMED,Clinical Finding
+134057,Disorder of cardiovascular system,Condition,SNOMED,Clinical Finding
+254761,Cough,Condition,SNOMED,Clinical Finding
+4176269,Emergency room admission,Observation,SNOMED,Procedure
+4199458,Passive immunization,Procedure,SNOMED,Procedure
+765457,Received certificate of high school equivalency,Observation,SNOMED,Clinical Finding
+4202832,Intubation,Procedure,SNOMED,Procedure
+4203771,Total replacement of hip,Procedure,SNOMED,Procedure
+317576,Coronary arteriosclerosis,Condition,SNOMED,Clinical Finding
+4207204,Excessive salivation,Condition,SNOMED,Clinical Finding
+4203780,Respiratory therapy,Procedure,SNOMED,Procedure
+4181917,Electroencephalogram,Procedure,SNOMED,Procedure
+4208104,Drug overdose,Condition,SNOMED,Clinical Finding
+432867,Hyperlipidemia,Condition,SNOMED,Clinical Finding
+314754,Wheezing,Condition,SNOMED,Clinical Finding
+438130,Opioid abuse,Condition,SNOMED,Clinical Finding
+4206920,Nebulizer therapy,Procedure,SNOMED,Procedure
+4209883,Drug rehabilitation and detoxification,Procedure,SNOMED,Procedure
+77074,Joint pain,Condition,SNOMED,Clinical Finding
+4237458,Fracture of clavicle,Condition,SNOMED,Clinical Finding
+4241479,Allergy education,Procedure,SNOMED,Procedure
+4240345,Physical examination,Procedure,SNOMED,Procedure
+320128,Essential hypertension,Condition,SNOMED,Clinical Finding
+4243827,Drug addiction counseling,Procedure,SNOMED,Procedure
+4246502,Neonatal screening,Measurement,SNOMED,Procedure
+4245614,Bleeding from anus,Condition,SNOMED,Clinical Finding
+43530950,Complication occurring during pregnancy,Condition,SNOMED,Clinical Finding
+45763582,Blindness due to type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+43531648,Total knee replacement,Procedure,SNOMED,Procedure
+4264141,Drug detoxification,Procedure,SNOMED,Procedure
+4189544,Microbial culture,Measurement,SNOMED,Procedure
+378001,Concussion with no loss of consciousness,Condition,SNOMED,Clinical Finding
+375671,Concussion with loss of consciousness,Condition,SNOMED,Clinical Finding
+4266842,Dribbling from mouth,Condition,SNOMED,Clinical Finding
+80502,Osteoporosis,Condition,SNOMED,Clinical Finding
+4275113,Insertion of intrauterine contraceptive device,Procedure,SNOMED,Procedure
+198809,Acute cholecystitis,Condition,SNOMED,Clinical Finding
+372328,Otitis media,Condition,SNOMED,Clinical Finding
+4276519,Extraction of wisdom tooth,Procedure,SNOMED,Procedure
+4278515,Biopsy of prostate,Procedure,SNOMED,Procedure
+319049,Acute respiratory failure,Condition,SNOMED,Clinical Finding
+4278672,Fracture of forearm,Condition,SNOMED,Clinical Finding
+261687,Hemoptysis,Condition,SNOMED,Clinical Finding
+4195694,Acute respiratory distress syndrome,Condition,SNOMED,Clinical Finding
+4238529,"Cystic fibrosis, prenatal detection",Procedure,SNOMED,Procedure
+37395648,"Primary small cell malignant neoplasm of lung, TNM stage 1",Condition,SNOMED,Clinical Finding
+37395649,"Primary small cell malignant neoplasm of lung, TNM stage 2",Condition,SNOMED,Clinical Finding
+37395650,"Primary small cell malignant neoplasm of lung, TNM stage 3",Condition,SNOMED,Clinical Finding
+37395651,"Primary small cell malignant neoplasm of lung, TNM stage 4",Condition,SNOMED,Clinical Finding
+4195085,Nasal congestion,Condition,SNOMED,Clinical Finding
+4238715,Removal of intrauterine device,Procedure,SNOMED,Procedure
+4285898,Polyp of colon,Condition,SNOMED,Clinical Finding
+81902,Urinary tract infectious disease,Condition,SNOMED,Clinical Finding
+442752,Muscle pain,Condition,SNOMED,Clinical Finding
+4286804,Excision of breast tissue,Procedure,SNOMED,Procedure
+44784270,Consultation for treatment,Observation,SNOMED,Procedure
+44784284,Magnetic resonance imaging for measurement of brain volume,Procedure,SNOMED,Procedure
+44784316,History of disarticulation at wrist,Observation,SNOMED,Context-dependent
+44782520,Chronic paralysis due to lesion of spinal cord,Condition,SNOMED,Clinical Finding
+80809,Rheumatoid arthritis,Condition,SNOMED,Clinical Finding
+44783196,Surgical manipulation of joint of knee,Procedure,SNOMED,Procedure
+44783610,Asthma self management,Observation,SNOMED,Procedure
+45765969,Agreeing on diabetes care plan,Procedure,SNOMED,Procedure
+45766064,History of single seizure,Observation,SNOMED,Context-dependent
+45766298,Combined chemotherapy and radiation therapy,Procedure,SNOMED,Procedure
+45766758,Colonoscopy planned,Observation,SNOMED,Context-dependent
+45767945,Coronary artery stent,Device,SNOMED,Physical Object
+45772840,Implantable cardiac pacemaker,Device,SNOMED,Physical Object
+45768439,Acute pulmonary embolism,Condition,SNOMED,Clinical Finding
+45768458,Victim of intimate partner abuse,Condition,SNOMED,Clinical Finding
+78272,Sprain of wrist,Condition,SNOMED,Clinical Finding
+45769019,Female infertility due to cystic fibrosis,Condition,SNOMED,Clinical Finding
+45769701,Home nebulizer therapy,Procedure,SNOMED,Procedure
+46271507,Doppler ultrasonography of renal vein,Procedure,SNOMED,Procedure
+46273821,Smoking cessation therapy,Procedure,SNOMED,Procedure
+46273826,Promotion of use of memory skills,Procedure,SNOMED,Procedure
+46272454,Inhaled steroid therapy,Procedure,SNOMED,Procedure
+46272459,Assessment of health and social care needs,Procedure,SNOMED,Procedure
+46272472,Assessment of anxiety,Procedure,SNOMED,Procedure
+46272583,Maintaining clear airway,Procedure,SNOMED,Procedure
+46272846,Skin condition care,Observation,SNOMED,Procedure
+37016920,Antenatal risk assessment,Procedure,SNOMED,Procedure
+37016945,Screening for drug abuse,Measurement,SNOMED,Procedure
+37017023,Recurrent rectal polyp,Condition,SNOMED,Clinical Finding
+37017222,Lack of access to transportation,Observation,SNOMED,Clinical Finding
+37018340,Induced termination of pregnancy,Procedure,SNOMED,Procedure
+37395717,Depression screening using PHQ-9 (Patient Health Questionnaire 9) score,Measurement,SNOMED,Procedure
+4324693,Mammography,Procedure,SNOMED,Procedure
+37397340,Mouth care,Observation,SNOMED,Procedure
+37397658,Weight management program,Procedure,SNOMED,Procedure
+36714564,Telehealth monitoring,Observation,SNOMED,Procedure
+4218106,Alcoholism,Condition,SNOMED,Clinical Finding
+4217646,Implantable defibrillator,Device,SNOMED,Physical Object
+4217975,Normal pregnancy,Condition,SNOMED,Clinical Finding
+4251171,Unemployed,Observation,SNOMED,Clinical Finding
+42536288,Shellfish,Observation,SNOMED,Substance
+4251306,Stress,Condition,SNOMED,Clinical Finding
+42539493,Fish,Observation,SNOMED,Substance
+4249893,Colonoscopy,Procedure,SNOMED,Procedure
+42539713,Minor surgery care management,Procedure,SNOMED,Procedure
+42538208,Not in labor force,Observation,SNOMED,Clinical Finding
+440448,Appendicitis,Condition,SNOMED,Clinical Finding
+4253640,"Hospital admission, short-term, 24 hours",Observation,SNOMED,Procedure
+4326266,Spinal cord injury rehabilitation,Procedure,SNOMED,Procedure
+4294548,Acute bacterial sinusitis,Condition,SNOMED,Clinical Finding
+4294513,Biopsy of colon,Procedure,SNOMED,Procedure
+4296166,Group psychotherapy,Procedure,SNOMED,Procedure
+42538933,Peanut,Observation,SNOMED,Substance
+35621755,Assessment using Morse Fall Scale,Procedure,SNOMED,Procedure
+35621760,Assessment using New York Heart Association Classification,Procedure,SNOMED,Procedure
+35621997,Assessment using AUDIT-C (Alcohol Use Disorders Identification Test - Consumption),Procedure,SNOMED,Procedure
+4295146,"Hospital admission, for observation",Observation,SNOMED,Procedure
+196236,Septic shock,Condition,SNOMED,Clinical Finding
+4295880,Intramuscular injection,Procedure,SNOMED,Procedure
+4296597,Cardiovascular stress testing,Procedure,SNOMED,Procedure
+381677,Spina bifida occulta,Condition,SNOMED,Clinical Finding
+36674642,Sepsis caused by virus,Condition,SNOMED,Clinical Finding
+4300756,Application of back brace,Procedure,SNOMED,Procedure
+4300976,Calorie restricted diet,Observation,SNOMED,Clinical Finding
+36684363,Tree pollen,Observation,SNOMED,Substance
+4193656,Initial psychiatric interview with mental status and evaluation,Procedure,SNOMED,Procedure
+199076,Tubal pregnancy,Condition,SNOMED,Clinical Finding
+4195136,Amputation above-knee,Procedure,SNOMED,Procedure
+4198190,Appendectomy,Procedure,SNOMED,Procedure
+4214376,Hyperglycemia,Condition,SNOMED,Clinical Finding
+4214746,Severe anxiety (panic),Condition,SNOMED,Clinical Finding
+4218408,Collection of blood specimen for laboratory,Procedure,SNOMED,Procedure
+436096,Chronic pain,Condition,SNOMED,Clinical Finding
+4309027,Idiopathic atrophic hypothyroidism,Condition,SNOMED,Clinical Finding
+37311061,COVID-19,Condition,SNOMED,Clinical Finding
+37311060,Suspected COVID-19,Observation,SNOMED,Context-dependent
+316139,Heart failure,Condition,SNOMED,Clinical Finding
+4223659,Fatigue,Condition,SNOMED,Clinical Finding
+4224654,Mold,Observation,SNOMED,Organism
+4225119,Neurological examination,Procedure,SNOMED,Procedure
+380378,Epilepsy,Condition,SNOMED,Clinical Finding
+44808752,Education about dementia,Procedure,SNOMED,Procedure
+4224646,Miscarriage in second trimester,Condition,SNOMED,Clinical Finding
+4311671,Episiotomy,Procedure,SNOMED,Procedure
+4312230,Periodic reevaluation and management of healthy individual,Observation,SNOMED,Procedure
+4311280,Injury of heart,Condition,SNOMED,Clinical Finding
+3661628,Screening for domestic abuse,Measurement,SNOMED,Procedure
+3655745,"Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test",Procedure,SNOMED,Procedure
+444362,Suicidal deliberate poisoning,Condition,SNOMED,Clinical Finding
+4314290,Cystic fibrosis sweat test,Measurement,SNOMED,Procedure
+44810636,Urinary tract infection care pathway,Observation,SNOMED,Procedure
+261325,Pulmonary emphysema,Condition,SNOMED,Clinical Finding
+432545,Bacterial infectious disease,Condition,SNOMED,Clinical Finding
+4337138,Transplant of lung,Procedure,SNOMED,Procedure
+4229440,Chronic congestive heart failure,Condition,SNOMED,Clinical Finding
+4230209,Psychiatric follow-up,Procedure,SNOMED,Procedure
+4231845,Manual testing of muscle function,Procedure,SNOMED,Procedure
+4234541,"Cytopathology procedure, preparation of smear, genital source",Procedure,SNOMED,Procedure
+4234705,Evaluation of psychiatric state of patient,Procedure,SNOMED,Procedure
+4235738,Prostatectomy,Procedure,SNOMED,Procedure
+440674,Gout,Condition,SNOMED,Clinical Finding
+45769905,Microalbuminuria due to type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+4238738,Physical therapy procedure,Observation,SNOMED,Procedure
+132797,Sepsis,Condition,SNOMED,Clinical Finding
+4240305,Thoracentesis,Procedure,SNOMED,Procedure
+200970,Carcinoma in situ of prostate,Condition,SNOMED,Clinical Finding
+197500,Primary malignant neoplasm of colon,Condition,SNOMED,Clinical Finding
+4311765,Secondary malignant neoplasm of colon,Condition,SNOMED,Clinical Finding
+4317150,Sudden cardiac death,Condition,SNOMED,Clinical Finding
+4316217,Primary fibromyalgia syndrome,Condition,SNOMED,Clinical Finding
+45770830,Macular edema and retinopathy due to type 2 diabetes mellitus,Condition,SNOMED,Clinical Finding
+4321590,Natural death with unknown cause,Observation,SNOMED,Clinical Finding
+1749008,cefpodoxime,Drug,RxNorm,Ingredient
+40762125,Lactate [Mass/volume] in Blood,Measurement,LOINC,Lab Test
+3027172,Left ventricular Ejection fraction,Measurement,LOINC,Clinical Observation
+3000481,Estrogen+Progesterone receptor Ag [Presence] in Tissue by Immune stain,Measurement,LOINC,Lab Test
+3027970,Globulin [Mass/volume] in Serum by calculation,Measurement,LOINC,Lab Test
+3022250,Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction,Measurement,LOINC,Lab Test
+3001802,Microalbumin/Creatinine [Mass Ratio] in Urine,Measurement,LOINC,Lab Test
+3006923,Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3024561,Albumin [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3006906,Calcium [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3009966,Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay,Measurement,LOINC,Lab Test
+3001420,Magnesium [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3013721,Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3008152,Bicarbonate [Moles/volume] in Arterial blood,Measurement,LOINC,Lab Test
+3024128,Bilirubin.total [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3020460,C reactive protein [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3011505,FEV1/FVC,Measurement,LOINC,Clinical Observation
+3024882,Oxygen/Total gas setting [Volume Fraction] Ventilator,Measurement,LOINC,Clinical Observation
+3027946,Carbon dioxide [Partial pressure] in Arterial blood,Measurement,LOINC,Lab Test
+3015632,"Carbon dioxide, total [Moles/volume] in Serum or Plasma",Measurement,LOINC,Lab Test
+3014051,Protein [Presence] in Urine by Test strip,Measurement,LOINC,Lab Test
+3006513,Bilirubin.total [Mass/volume] in Urine by Test strip,Measurement,LOINC,Lab Test
+3014094,"Carbon dioxide, total [Moles/volume] in Blood",Measurement,LOINC,Lab Test
+3009542,Hematocrit [Volume Fraction] of Blood,Measurement,LOINC,Lab Test
+3018572,Chloride [Moles/volume] in Blood,Measurement,LOINC,Lab Test
+3014576,Chloride [Moles/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3007070,Cholesterol in HDL [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3027114,Cholesterol [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3015182,Erythrocyte distribution width [Entitic volume] by Automated count,Measurement,LOINC,Lab Test
+3007220,Creatine kinase [Enzymatic activity/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3016723,Creatinine [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3008841,Primary tumor.clinical [Class] Cancer,Measurement,LOINC,Clinical Observation
+3007727,Regional lymph nodes.clinical [Class] Cancer,Measurement,LOINC,Clinical Observation
+3006575,Distant metastases.clinical [Class] Cancer,Measurement,LOINC,Clinical Observation
+3022698,Stage group.clinical Cancer,Measurement,LOINC,Clinical Observation
+3024717,Tumor marker Cancer,Measurement,LOINC,Clinical Observation
+3001122,Ferritin [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3000483,Glucose [Mass/volume] in Blood,Measurement,LOINC,Lab Test
+3004501,Glucose [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3022035,Basic metabolic 2000 panel - Serum or Plasma,Measurement,LOINC,Lab Test
+3026023,Comprehensive metabolic 2000 panel - Serum or Plasma,Measurement,LOINC,Lab Test
+3019060,Gas panel - Arterial blood,Measurement,LOINC,Lab Test
+3037467,Urinalysis macro (dipstick) panel - Urine,Measurement,LOINC,Lab Test
+3001643,Hemoglobin and Hematocrit panel - Blood,Measurement,LOINC,Lab Test
+3002400,Iron [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3021044,Iron binding capacity [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3000185,Iron saturation [Mass Fraction] in Serum or Plasma,Measurement,LOINC,Lab Test
+3035350,Ketones [Presence] in Urine by Test strip,Measurement,LOINC,Lab Test
+3016436,Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3009261,Glucose [Presence] in Urine by Test strip,Measurement,LOINC,Lab Test
+3022192,Triglyceride [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3026361,Erythrocytes [#/volume] in Blood,Measurement,LOINC,Lab Test
+3010813,Leukocytes [#/volume] in Blood,Measurement,LOINC,Lab Test
+3007461,Platelets [#/volume] in Blood,Measurement,LOINC,Lab Test
+3023091,Interleukin 6 [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3027801,Oxygen [Partial pressure] in Arterial blood,Measurement,LOINC,Lab Test
+3016502,Oxygen saturation in Arterial blood,Measurement,LOINC,Lab Test
+3011367,Oxygen saturation Calculated from oxygen partial pressure in Blood,Measurement,LOINC,Lab Test
+3019977,pH of Arterial blood,Measurement,LOINC,Lab Test
+3023103,Potassium [Moles/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3037141,Abuse Status [OMAHA],Observation,LOINC,Survey
+3013603,Prostate specific Ag [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3020630,Protein [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3025315,Body weight,Measurement,LOINC,Clinical Observation
+3000285,Sodium [Moles/volume] in Blood,Measurement,LOINC,Lab Test
+3019550,Sodium [Moles/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3009201,Thyrotropin [Units/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3008598,Thyroxine (T4) free [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3002385,Erythrocyte distribution width [Ratio],Measurement,LOINC,Lab Test
+3024731,MCV [Entitic volume],Measurement,LOINC,Lab Test
+3013682,Urea nitrogen [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3008204,Clarity of Urine,Measurement,LOINC,Lab Test
+3002736,Platelet distribution width [Entitic volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+3014902,Physical findings of Prostate,Measurement,LOINC,Clinical Observation
+3043111,Platelet mean volume [Entitic volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+3046853,Race,Observation,LOINC,Clinical Observation
+3045716,Anion gap in Serum or Plasma,Measurement,LOINC,Lab Test
+3046581,Size.maximum dimension in Tumor,Measurement,LOINC,Lab Test
+3030315,Polyp size greatest dimension,Measurement,LOINC,Lab Test
+3029187,Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3046279,Procalcitonin [Mass/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+3045501,PT panel - Platelet poor plasma by Coagulation assay,Measurement,LOINC,Lab Test
+3034263,Pain severity - Reported,Observation,LOINC,Clinical Observation
+3049273,DXA Radius and Ulna [T-score] Bone density,Measurement,LOINC,Clinical Observation
+3051825,Creatinine [Mass/volume] in Blood,Measurement,LOINC,Lab Test
+3038553,Body mass index (BMI) [Ratio],Measurement,LOINC,Clinical Observation
+3028833,Bilirubin.total [Mass/volume] in Blood,Measurement,LOINC,Lab Test
+3044486,PHQ-9 quick depression assessment panel [Reported.PHQ],Observation,LOINC,Survey
+3042932,Patient Health Questionnaire 9 item (PHQ-9) total score [Reported],Observation,LOINC,Survey
+3046523,Site of distant metastasis in Breast tumor,Measurement,LOINC,Lab Test
+3043469,Capillary refill [Time] of Nail bed,Measurement,LOINC,Clinical Observation
+3023314,Hematocrit [Volume Fraction] of Blood by Automated count,Measurement,LOINC,Lab Test
+3004410,Hemoglobin A1c/Hemoglobin.total in Blood,Measurement,LOINC,Lab Test
+3051031,History of Hospitalizations+Outpatient visits Narrative,Observation,LOINC,Clinical Observation
+3051673,US Guidance for biopsy of Prostate,Procedure,LOINC,Clinical Observation
+3051714,Fibrin D-dimer FEU [Mass/volume] in Platelet poor plasma,Measurement,LOINC,Lab Test
+3032503,Calcium [Mass/volume] in Blood,Measurement,LOINC,Lab Test
+3031616,Iron and Iron binding capacity panel - Serum or Plasma,Measurement,LOINC,Lab Test
+3041230,Basic metabolic panel - Blood,Measurement,LOINC,Lab Test
+40758030,Preferred language,Observation,LOINC,Clinical Observation
+40758406,HIV status,Observation,LOINC,Clinical Observation
+40758413,Blood pressure systolic and diastolic,Measurement,LOINC,Clinical Observation
+40758534,Heart failure tracking panel,Measurement,LOINC,Clinical Observation
+40758878,Patient Health Questionnaire 2 item (PHQ-2) [Reported],Observation,LOINC,Survey
+40758879,Patient Health Questionnaire 2 item (PHQ-2) total score [Reported],Observation,LOINC,Survey
+40759172,Hispanic or Latino,Observation,LOINC,Clinical Observation
+40759918,Address,Observation,LOINC,Clinical Observation
+40760142,Auto Differential panel - Blood,Measurement,LOINC,Lab Test
+3007876,Appearance of Urine,Measurement,LOINC,Lab Test
+40760809,Lipid panel with direct LDL - Serum or Plasma,Measurement,LOINC,Lab Test
+3018834,Bilirubin.total [Presence] in Urine by Test strip,Measurement,LOINC,Lab Test
+3027162,Color of Urine,Measurement,LOINC,Lab Test
+40761014,Hemoglobin.gastrointestinal.lower [Presence] in Stool by Immunoassay --1st specimen,Measurement,LOINC,Lab Test
+3024629,Glucose [Mass/volume] in Urine by Test strip,Measurement,LOINC,Lab Test
+3011397,Hemoglobin [Presence] in Urine by Test strip,Measurement,LOINC,Lab Test
+3023539,Ketones [Mass/volume] in Urine by Test strip,Measurement,LOINC,Lab Test
+3000348,Leukocyte esterase [Presence] in Urine by Test strip,Measurement,LOINC,Lab Test
+3021601,Nitrite [Presence] in Urine by Test strip,Measurement,LOINC,Lab Test
+3022621,pH of Urine by Test strip,Measurement,LOINC,Lab Test
+3005897,Protein [Mass/volume] in Urine by Test strip,Measurement,LOINC,Lab Test
+3000330,Specific gravity of Urine by Test strip,Measurement,LOINC,Lab Test
+40761511,CBC panel - Blood by Automated count,Measurement,LOINC,Lab Test
+3034426,Prothrombin time (PT),Measurement,LOINC,Lab Test
+3011948,Monocytes/100 leukocytes in Blood by Automated count,Measurement,LOINC,Lab Test
+40762499,Oxygen saturation in Arterial blood by Pulse oximetry,Measurement,LOINC,Clinical Observation
+40762516,Morse Fall Scale panel,Observation,LOINC,Survey
+40762523,Fall risk total [Morse Fall Scale],Observation,LOINC,Survey
+40762524,Fall risk level [Morse Fall Scale],Observation,LOINC,Survey
+40762619,Treatment status Cancer,Measurement,LOINC,Clinical Observation
+40762638,Body mass index (BMI) [Percentile] Per age and sex,Measurement,LOINC,Clinical Observation
+3023368,Bacteria identified in Blood by Culture,Measurement,LOINC,Lab Test
+3005136,Cladosporium herbarum IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3000876,Codfish IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3001247,Common Ragweed IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3036780,American house dust mite IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3014599,Egg white IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+40764337,PROMIS short form - global - version 1.1,Observation,LOINC,Survey
+3019406,Latex IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3006734,White Oak IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3012494,Peanut IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+40765078,PROMIS item bank - 29 profile,Observation,LOINC,Survey
+3021226,Shrimp IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3015076,Soybean IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3006451,Walnut IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3027231,Wheat IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3005456,Potassium [Moles/volume] in Blood,Measurement,LOINC,Lab Test
+3004295,Urea nitrogen [Mass/volume] in Blood,Measurement,LOINC,Lab Test
+3022217,INR in Platelet poor plasma by Coagulation assay,Measurement,LOINC,Lab Test
+40766239,How many people are living or staying at this address [#],Observation,LOINC,Clinical Observation
+40766240,Are you covered by health insurance or some other kind of health care plan [PhenX],Observation,LOINC,Clinical Observation
+40766311,"What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX]",Observation,LOINC,Clinical Observation
+40768439,Drugs of abuse 5 panel - Urine by Screen method,Measurement,LOINC,Lab Test
+40769179,Percentage area affected by eczema Head and Neck [PhenX],Measurement,LOINC,Clinical Observation
+40769184,Percentage area affected by eczema Upper extremity - bilateral [PhenX],Measurement,LOINC,Clinical Observation
+40769189,Percentage area affected by eczema Trunk [PhenX],Measurement,LOINC,Clinical Observation
+40769194,Percentage area affected by eczema Lower extremity - bilateral [PhenX],Measurement,LOINC,Clinical Observation
+3000905,Leukocytes [#/volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+3035995,Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma,Measurement,LOINC,Lab Test
+40770471,Employment status - current,Observation,LOINC,Clinical Observation
+3023430,Cat dander IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3020655,Honey bee IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+40771926,U.S. standard certificate of death - 2003 revision,Observation,LOINC,Survey
+40771960,Cause of death [US Standard Certificate of Death],Observation,LOINC,Survey
+40772159,Generalized anxiety disorder 7 item (GAD-7),Observation,LOINC,Survey
+42870592,"CBC W Differential panel, method unspecified - Blood",Measurement,LOINC,Lab Test
+42868746,Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ],Observation,LOINC,Survey
+3013429,Basophils [#/volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+3013869,Basophils/100 leukocytes in Blood by Automated count,Measurement,LOINC,Lab Test
+3028615,Eosinophils [#/volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+42869688,Veterans Rand health survey - 36 item (VR-36),Observation,LOINC,Survey
+42869689,Veterans Rand health survey - 12 item (VR-12),Observation,LOINC,Survey
+3010457,Eosinophils/100 leukocytes in Blood by Automated count,Measurement,LOINC,Lab Test
+42869853,Quality of life score [KOOS],Observation,LOINC,Survey
+42869854,Sport-recreation score [KOOS],Observation,LOINC,Survey
+42869557,Housing status,Observation,LOINC,Survey
+3000963,Hemoglobin [Mass/volume] in Blood,Measurement,LOINC,Lab Test
+42869711,PROMIS-29 Sleep disturbance score,Observation,LOINC,Survey
+42869713,PROMIS-29 Satisfaction with participation in social roles score,Observation,LOINC,Survey
+42869715,PROMIS-29 Physical function score,Observation,LOINC,Survey
+42869717,PROMIS-29 Pain interference score,Observation,LOINC,Survey
+42869719,PROMIS-29 Fatigue score,Observation,LOINC,Survey
+42869721,PROMIS-29 Depression score,Observation,LOINC,Survey
+42869723,PROMIS-29 Anxiety score,Observation,LOINC,Survey
+42869725,PROMIS-10 Global Mental Health (GMH) score,Observation,LOINC,Survey
+42869727,PROMIS-10 Global Physical Health (GPH) score,Observation,LOINC,Survey
+42869728,VR-36 Mental health (MH) score - oblique method,Observation,LOINC,Survey
+42869729,VR-36 Role emotion (RE) score - oblique method,Observation,LOINC,Survey
+42869730,VR-36 Social functioning (SF) score - oblique method,Observation,LOINC,Survey
+42869731,VR-36 Vitality (VT) score - oblique method,Observation,LOINC,Survey
+42869732,VR-36 General health (GH) score - oblique method,Observation,LOINC,Survey
+42869733,VR-36 Bodily pain (BP) score - oblique method,Observation,LOINC,Survey
+42869734,VR-36 Role physical (RP) score - oblique method,Observation,LOINC,Survey
+42869735,VR-36 Physical functioning (PF) score - oblique method,Observation,LOINC,Survey
+42869764,VR-12 Mental health (MH) score - oblique method,Observation,LOINC,Survey
+42869765,VR-12 Role emotion (RE) score - oblique method,Observation,LOINC,Survey
+42869766,VR-12 Social functioning (SF) score - oblique method,Observation,LOINC,Survey
+42869767,VR-12 Vitality (VT) score - oblique method,Observation,LOINC,Survey
+42869768,VR-12 General health (GH) score - oblique method,Observation,LOINC,Survey
+42869769,VR-12 Bodily pain (BP) score - oblique method,Observation,LOINC,Survey
+42869770,VR-12 Role physical (RP) score - oblique method,Observation,LOINC,Survey
+42869771,VR-12 Physical functioning (PF) score - oblique method,Observation,LOINC,Survey
+42869846,Knee injury and Osteoarthritis Outcome Score [KOOS],Observation,LOINC,Survey
+42869847,Hip Dysfunction and Osteoarthritis Outcome Score [HOOS],Observation,LOINC,Survey
+42869848,Quality of life score [HOOS],Observation,LOINC,Survey
+42869849,Sport-recreation score [HOOS],Observation,LOINC,Survey
+42869850,Activities of daily living score [HOOS],Observation,LOINC,Survey
+42869851,Symptoms score [HOOS],Observation,LOINC,Survey
+42869852,Pain score [HOOS],Observation,LOINC,Survey
+42869855,Activities of daily living score [KOOS],Observation,LOINC,Survey
+42869856,Symptoms score [KOOS],Observation,LOINC,Survey
+42869857,Pain score [KOOS],Observation,LOINC,Survey
+42869860,Total score [MMSE],Observation,LOINC,Survey
+46234680,Alcohol Use Disorder Identification Test - Consumption [AUDIT-C],Observation,LOINC,Survey
+43054909,Tobacco smoking status,Observation,LOINC,Clinical Observation
+43055141,Pain severity - 0-10 verbal numeric rating [Score] - Reported,Measurement,LOINC,Clinical Observation
+3001488,Cow milk IgE Ab [Units/volume] in Serum,Measurement,LOINC,Lab Test
+3004327,Lymphocytes [#/volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+3037511,Lymphocytes/100 leukocytes in Blood by Automated count,Measurement,LOINC,Lab Test
+44786664,Weight difference [Mass difference] --pre dialysis - post dialysis,Measurement,LOINC,Clinical Observation
+3033575,Monocytes [#/volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+3013650,Neutrophils [#/volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+46234710,Symptom,Observation,LOINC,Clinical Observation
+46235010,Mental health Outpatient Note,Observation,LOINC,Clinical Observation
+46235357,Total score [AUDIT-C],Observation,LOINC,Survey
+46235471,Iron panel - Serum or Plasma,Measurement,LOINC,Lab Test
+46235652,Pain severity in the past week - 0-10 numeric rating [Reported],Observation,LOINC,Survey
+46235654,Primary insurance,Observation,LOINC,Clinical Observation
+46235505,"Humiliation, Afraid, Rape, and Kick questionnaire [HARK]",Observation,LOINC,Survey
+46235507,"Within the last year, have you been afraid of your partner or ex-partner",Observation,LOINC,Survey
+46234808,Total score [HARK],Observation,LOINC,Survey
+46235214,Sexual orientation,Observation,LOINC,Clinical Observation
+3008342,Neutrophils/100 leukocytes in Blood by Automated count,Measurement,LOINC,Lab Test
+46236327,Weight-for-length Per age and sex,Measurement,LOINC,Clinical Observation
+3024929,Platelets [#/volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+3012030,MCH [Entitic mass] by Automated count,Measurement,LOINC,Lab Test
+3009744,MCHC [Mass/volume] by Automated count,Measurement,LOINC,Lab Test
+3023599,MCV [Entitic volume] by Automated count,Measurement,LOINC,Lab Test
+3019897,Erythrocyte distribution width [Ratio] by Automated count,Measurement,LOINC,Lab Test
+3020416,Erythrocytes [#/volume] in Blood by Automated count,Measurement,LOINC,Lab Test
+21494966,Physical findings of Abdomen by Palpation,Measurement,LOINC,Clinical Observation
+21492987,Influenza virus A and B Ag panel - Upper respiratory specimen by Rapid immunoassay,Measurement,LOINC,Lab Test
+21492988,Influenza virus A Ag [Presence] in Upper respiratory specimen by Rapid immunoassay,Measurement,LOINC,Lab Test
+21492989,Influenza virus B Ag [Presence] in Upper respiratory specimen by Rapid immunoassay,Measurement,LOINC,Lab Test
+42529420,Cytokines panel - Serum or Plasma,Measurement,LOINC,Lab Test
+42528763,Highest level of education,Observation,LOINC,Clinical Observation
+42528831,Drug Abuse Screening Test-10 [DAST-10],Observation,LOINC,Survey
+42529243,Total score [DAST-10],Observation,LOINC,Survey
+3006322,Oral temperature,Measurement,LOINC,Clinical Observation
+3036277,Body height,Measurement,LOINC,Clinical Observation
+3020891,Body temperature,Measurement,LOINC,Clinical Observation
+42529398,Mental health Telehealth Note,Observation,LOINC,Clinical Observation
+3012888,Diastolic blood pressure,Measurement,LOINC,Clinical Observation
+3027598,Mean blood pressure,Measurement,LOINC,Clinical Observation
+3004249,Systolic blood pressure,Measurement,LOINC,Clinical Observation
+36203113,ERBB2 gene duplication [Presence] in Breast cancer specimen by FISH,Measurement,LOINC,Lab Test
+36203114,HER2 [Presence] in Breast cancer specimen by Immune stain,Measurement,LOINC,Lab Test
+36203168,Estrogen receptor Ag [Presence] in Breast cancer specimen by Immune stain,Measurement,LOINC,Lab Test
+36203170,Progesterone receptor Ag [Presence] in Breast cancer specimen by Immune stain,Measurement,LOINC,Lab Test
+36203174,Lymph nodes with macrometastases [#] in Cancer specimen by Light microscopy,Measurement,LOINC,Lab Test
+36203175,Lymph nodes with micrometastases [#] in Cancer specimen by Light microscopy,Measurement,LOINC,Lab Test
+36203183,Lymph nodes with isolated tumor cells [#] in Cancer specimen by Light microscopy,Measurement,LOINC,Lab Test
+36203185,Blood pressure panel with all children optional,Measurement,LOINC,Clinical Observation
+36304362,Suicide prevention note,Observation,LOINC,Clinical Observation
+36305765,Functional capacity NYHA,Observation,LOINC,Clinical Observation
+36304558,Objective assessment of cardiovascular disease NYHA,Observation,LOINC,Clinical Observation
+36305408,Response to cancer treatment,Observation,LOINC,Clinical Observation
+36304747,Gram positive blood culture panel by Probe in Positive blood culture,Measurement,LOINC,Lab Test
+3027018,Heart rate,Measurement,LOINC,Clinical Observation
+36305244,Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen],Observation,LOINC,Survey
+36304827,Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen],Observation,LOINC,Survey
+36305612,Troponin I.cardiac panel - Serum or Plasma by High sensitivity method,Measurement,LOINC,Lab Test
+36306105,Troponin I.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method,Measurement,LOINC,Lab Test
+1175723,What number best describes how pain has interfered with your enjoyment of life during the past week,Observation,LOINC,Survey
+1175797,What number best describes how pain has interfered with your general activity during the past week,Observation,LOINC,Survey
+1176345,"Pain intensity, Enjoyment of life, General activity scale [PEG]",Observation,LOINC,Survey
+37020003,Rhinovirus RNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+37021152,Respiratory syncytial virus RNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+37020808,Human metapneumovirus RNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+37021465,Parainfluenza virus 3 RNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+37019613,Parainfluenza virus 2 RNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+37019589,Parainfluenza virus 1 RNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+37021252,Influenza virus B RNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+37020635,Influenza virus A RNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+37021212,Respiratory pathogens DNA and RNA panel - Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+3024171,Respiratory rate,Measurement,LOINC,Clinical Observation
+37021305,"Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]",Observation,LOINC,Survey
+1510632,baricitinib 2 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+37020108,Do you feel physically and emotionally safe where you currently live [PRAPARE],Observation,LOINC,Survey
+37020580,Are you a refugee,Observation,LOINC,Survey
+37021367,"Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE]",Observation,LOINC,Survey
+37020032,How often do you see or talk to people that you care about and feel close to [PRAPARE],Observation,LOINC,Survey
+37020730,"Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living",Observation,LOINC,Survey
+37020774,Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE],Observation,LOINC,Survey
+37020172,Are you worried about losing your housing [PRAPARE],Observation,LOINC,Survey
+37021580,Discharged from the U.S. Armed Forces,Observation,LOINC,Survey
+37020846,Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE],Observation,LOINC,Survey
+37020116,Stress level,Observation,LOINC,Clinical Observation
+1002237,New York Heart Association Functional Classification panel,Measurement,LOINC,Clinical Observation
+1002061,Adenovirus A+B+C+D+E DNA [Presence] in Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+706158,SARS-CoV-2 (COVID-19) RNA panel - Respiratory specimen by NAA with probe detection,Measurement,LOINC,Lab Test
+3000053,Head Occipital-frontal circumference,Measurement,LOINC,Clinical Observation
+40224805,1 ML medroxyprogesterone acetate 150 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+40228230,cetirizine hydrochloride 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40228214,cetirizine hydrochloride 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40229134,acetaminophen 21.7 MG/ML / dextromethorphan hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution,Drug,RxNorm,Clinical Drug
+40231925,acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40231805,Abuse-Deterrent 12 HR oxycodone hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin],Drug,RxNorm,Branded Drug
+40231918,acetaminophen 325 MG / oxycodone hydrochloride 10 MG Oral Tablet [Percocet],Drug,RxNorm,Branded Drug
+40232448,diphenhydramine hydrochloride 25 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40231921,acetaminophen 325 MG / oxycodone hydrochloride 2.5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40232707,oxycodone hydrochloride 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19006318,penicillin G 375 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+19007332,methotrexate 2.5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19008572,hydrocortisone 10 MG/ML Topical Cream,Drug,RxNorm,Clinical Drug
+19009384,"insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",Drug,RxNorm,Branded Drug
+40236446,methylphenidate hydrochloride 20 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40236824,phenazopyridine hydrochloride 100 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40239151,donepezil hydrochloride 23 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40241455,100 ML zoledronic acid 0.04 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+40241958,chloroquine phosphate 500 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40243394,atropine sulfate 0.31 MG/ML Ophthalmic Solution,Drug,RxNorm,Clinical Drug
+40243436,1 ML atropine sulfate 1 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+1112807,aspirin,Drug,RxNorm,Ingredient
+40244026,naloxone hydrochloride 0.4 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+42707627,rocuronium bromide 10 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+42708093,ivacaftor 150 MG Oral Tablet [Kalydeco],Drug,RxNorm,Branded Drug
+42902245,{5 (ethinyl estradiol 0.02 MG / norethindrone acetate 1 MG Oral Tablet) / 7 (ethinyl estradiol 0.03 MG / norethindrone acetate 1 MG Oral Tablet) / 9 (ethinyl estradiol 0.035 MG / norethindrone acetate 1 MG Oral Tablet) / 7 (ferrous fumarate 75 MG Oral...,Drug,RxNorm,Branded Pack
+43012036,chlorpheniramine maleate 4 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+43012754,levonorgestrel 0.00354 MG/HR Drug Implant,Drug,RxNorm,Clinical Drug
+43012433,21 DAY ethinyl estradiol 0.000625 MG/HR / etonogestrel 0.005 MG/HR Vaginal System [NuvaRing],Drug,RxNorm,Quant Branded Drug
+43526467,canagliflozin 100 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1150837,terfenadine 60 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1734107,azithromycin 250 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+43560541,glycopyrrolate 1.5 MG Oral Tablet [Glycate],Drug,RxNorm,Branded Drug
+44784878,naltrexone hydrochloride 50 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+44816277,168 HR ethinyl estradiol 0.00146 MG/HR / norelgestromin 0.00625 MG/HR Transdermal System,Drug,RxNorm,Quant Clinical Drug
+45892894,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,Drug,RxNorm,Quant Clinical Drug
+45892078,palbociclib 100 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+1748975,cefepime,Drug,RxNorm,Ingredient
+46221626,levonorgestrel 0.000813 MG/HR Intrauterine System [Liletta],Drug,RxNorm,Branded Drug
+46234440,ivabradine 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+46234522,doxycycline hyclate 100 MG,Drug,RxNorm,Clinical Drug Comp
+46233710,doxycycline monohydrate 100 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+46233988,doxycycline monohydrate 50 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+46275711,cefotaxime 2000 MG Injection,Drug,RxNorm,Clinical Drug
+46275809,sacubitril 97 MG / valsartan 103 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+46275123,20 ML tocilizumab 20 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+46275184,ado-trastuzumab emtansine 100 MG Injection,Drug,RxNorm,Clinical Drug
+46275427,piperacillin 2000 MG / tazobactam 250 MG Injection,Drug,RxNorm,Clinical Drug
+46275444,piperacillin 4000 MG / tazobactam 500 MG Injection,Drug,RxNorm,Clinical Drug
+46275507,"1 ML heparin sodium, porcine 5000 UNT/ML Injection",Drug,RxNorm,Quant Clinical Drug
+46275916,1 ML epinephrine 1 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+46287312,aztreonam 2000 MG Injection,Drug,RxNorm,Clinical Drug
+46287390,20 ML ciprofloxacin 10 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+35603224,10 ML furosemide 10 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+35606192,10 ML alfentanil 0.5 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+35605380,remifentanil 2 MG Injection,Drug,RxNorm,Clinical Drug
+35605858,1 ML morphine sulfate 5 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+35605881,100 ML epirubicin hydrochloride 2 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+35606289,etoposide 100 MG Injection,Drug,RxNorm,Clinical Drug
+35606514,cyclophosphamide 1000 MG Injection,Drug,RxNorm,Clinical Drug
+35603430,10 ML fentanyl 0.05 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+35603924,10 ML oxaliplatin 5 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+35604087,cisplatin 50 MG Injection,Drug,RxNorm,Clinical Drug
+35604143,10 ML pamidronate disodium 3 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+35605482,2 ML ondansetron 2 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+42629330,abobotulinumtoxinA 300 UNT Injection [Dysport],Drug,RxNorm,Branded Drug
+42629347,10 ML doxorubicin hydrochloride 2 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+42628973,10 ML fluorouracil 50 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+40220871,leucovorin 100 MG Injection,Drug,RxNorm,Clinical Drug
+40220960,alteplase 100 MG Injection,Drug,RxNorm,Clinical Drug
+40221352,150 ML vancomycin 5 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+40221355,vancomycin 1000 MG Injection,Drug,RxNorm,Clinical Drug
+40220386,100 ML propofol 10 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+40220497,5 ML sufentanil 0.05 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+1718412,levonorgestrel 0.000729 MG/HR Intrauterine System [Kyleena],Drug,RxNorm,Branded Drug
+1718701,Abuse-Deterrent 12 HR oxycodone hydrochloride 15 MG Extended Release Oral Tablet,Drug,RxNorm,Clinical Drug
+1718758,1 ML docetaxel 20 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+1718765,12 HR hydrocodone bitartrate 10 MG Extended Release Oral Capsule,Drug,RxNorm,Quant Clinical Drug
+1594382,NDA020800 0.3 ML epinephrine 1 MG/ML Auto-Injector,Drug,RxNorm,Clinical Drug
+1592922,ribociclib 200 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1335471,benazepril,Drug,RxNorm,Ingredient
+793851,neratinib 40 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+792664,abemaciclib 100 MG Oral Tablet [Verzenio],Drug,RxNorm,Branded Drug
+1167323,allopurinol 100 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1332419,amlodipine 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1150771,astemizole 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1101556,colchicine 0.6 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+723042,diazepam 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19018935,digoxin 0.125 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19019273,naproxen 500 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19019308,24 HR nicotine 0.292 MG/HR Transdermal System,Drug,RxNorm,Quant Clinical Drug
+19019851,tamoxifen 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19019979,ibuprofen 100 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19020053,acetaminophen 500 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+926488,pancreatin 600 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1348267,anastrozole 1 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1340128,captopril,Drug,RxNorm,Ingredient
+19022781,carvedilol 25 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19022830,letrozole 2.5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+964261,vitamin B12 5 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+19023398,sevoflurane 1000 MG/ML Inhalation Solution,Drug,RxNorm,Clinical Drug
+19023564,cefdinir 300 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+19028343,clonazepam 0.25 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19029476,dornase alfa 1 MG/ML Inhalation Solution [Pulmozyme],Drug,RxNorm,Branded Drug
+19030765,1 ML epoetin alfa 4000 UNT/ML Injection [Epogen],Drug,RxNorm,Quant Branded Drug
+19033893,ibuprofen 400 MG Oral Tablet [Ibu],Drug,RxNorm,Branded Drug
+19041324,acetaminophen 325 MG Oral Tablet [Tylenol],Drug,RxNorm,Branded Drug
+35202042,1 ML vasopressin (USP) 20 UNT/ML Injection,Drug,RxNorm,Quant Clinical Drug
+1366764,5 ML hyaluronidase-oysk 2000 UNT/ML / trastuzumab-oysk 120 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+1511248,NDA020503 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler,Drug,RxNorm,Clinical Drug
+1734132,azithromycin 250 MG Oral Tablet [Zithromax],Drug,RxNorm,Branded Drug
+1768849,cefaclor,Drug,RxNorm,Ingredient
+1771162,cefazolin,Drug,RxNorm,Ingredient
+1775741,cefoxitin,Drug,RxNorm,Ingredient
+1776684,ceftazidime,Drug,RxNorm,Ingredient
+1777806,ceftriaxone,Drug,RxNorm,Ingredient
+1778162,cefuroxime,Drug,RxNorm,Ingredient
+1786621,cephalexin,Drug,RxNorm,Ingredient
+37499275,remdesivir 100 MG Injection,Drug,RxNorm,Clinical Drug
+19057271,lorazepam 2 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+19010522,"cyclosporine, modified 100 MG Oral Capsule",Drug,RxNorm,Clinical Drug
+1321363,4 ML norepinephrine 1 MG/ML Injection,Drug,RxNorm,Quant Clinical Drug
+19059056,aspirin 81 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1154062,72 HR fentanyl 0.025 MG/HR Transdermal System,Drug,RxNorm,Quant Clinical Drug
+1154380,albuterol 5 MG/ML Inhalation Solution,Drug,RxNorm,Clinical Drug
+1796435,cefixime,Drug,RxNorm,Ingredient
+1796458,cefdinir,Drug,RxNorm,Ingredient
+1545959,atorvastatin 80 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+997899,clindamycin 300 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+1308216,lisinopril,Drug,RxNorm,Ingredient
+19073094,amlodipine 2.5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19073183,amoxicillin 250 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+19073188,amoxicillin 500 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19073777,azithromycin 250 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19074679,carbamazepine 20 MG/ML Oral Suspension [Tegretol],Drug,RxNorm,Branded Drug
+19074841,12 HR cefaclor 500 MG Extended Release Oral Tablet,Drug,RxNorm,Quant Clinical Drug
+19074843,cefaclor 250 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+19075001,cefuroxime 250 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19075601,clopidogrel 75 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19076374,diazepam 5 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+19077218,exemestane 25 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19077344,ferrous sulfate 325 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19077463,fluoxetine 20 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+19077572,galantamine 4 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19078106,hydrochlorothiazide 25 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19078461,ibuprofen 200 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1107882,loratadine 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19078924,midazolam 1 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+920300,nitrofurantoin 5 MG/ML Oral Suspension,Drug,RxNorm,Clinical Drug
+920334,"nitrofurantoin, macrocrystals 50 MG Oral Capsule",Drug,RxNorm,Clinical Drug
+1551170,prednisone 20 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1551192,prednisone 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+739207,sertraline 100 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1539411,simvastatin 20 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19079524,sodium chloride 9 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+19079658,spironolactone 25 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+836659,tacrine 10 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+1707772,vancomycin 50 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+1127433,acetaminophen 325 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19079924,acetaminophen 160 MG Chewable Tablet,Drug,RxNorm,Clinical Drug
+957136,furosemide 40 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19080128,lisinopril 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19080129,lisinopril 20 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1539463,simvastatin 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1133231,buprenorphine 2 MG / naloxone 0.5 MG Sublingual Tablet,Drug,RxNorm,Clinical Drug
+966010,72 HR scopolamine 0.0139 MG/HR Transdermal System [Transderm Scop],Drug,RxNorm,Quant Branded Drug
+1331235,quinapril,Drug,RxNorm,Ingredient
+1334456,ramipril,Drug,RxNorm,Ingredient
+19099674,sirolimus 2 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1341927,enalapril,Drug,RxNorm,Ingredient
+1519937,etonogestrel 68 MG Drug Implant,Drug,RxNorm,Clinical Drug
+19112599,chlorpheniramine maleate 2 MG/ML Oral Solution,Drug,RxNorm,Clinical Drug
+734356,pregabalin 100 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+782047,isoflurane 999 MG/ML Inhalation Solution,Drug,RxNorm,Clinical Drug
+1713671,amoxicillin 250 MG / clavulanate 125 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19002796,desflurane 1000 MG/ML Inhalation Solution,Drug,RxNorm,Clinical Drug
+1177480,ibuprofen,Drug,RxNorm,Ingredient
+1378388,paclitaxel 100 MG Injection,Drug,RxNorm,Clinical Drug
+715294,duloxetine 20 MG Delayed Release Oral Capsule,Drug,RxNorm,Clinical Drug
+1344909,carboplatin 10 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+19122186,lopinavir 200 MG / ritonavir 50 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19123231,atomoxetine 100 MG Oral Capsule,Drug,RxNorm,Clinical Drug
+19125062,loratadine 5 MG Chewable Tablet,Drug,RxNorm,Clinical Drug
+1359550,lapatinib 250 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19126352,nitroglycerin 0.4 MG/ACTUAT Mucosal Spray,Drug,RxNorm,Clinical Drug
+1114379,0.67 ML anakinra 149 MG/ML Prefilled Syringe,Drug,RxNorm,Quant Clinical Drug
+1304048,5 ML fulvestrant 50 MG/ML Prefilled Syringe,Drug,RxNorm,Quant Clinical Drug
+19127904,{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day],Drug,RxNorm,Branded Pack
+19127918,{21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Levora 0.15/30 28 Day],Drug,RxNorm,Branded Pack
+19127922,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day],Drug,RxNorm,Branded Pack
+19128009,{7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique],Drug,RxNorm,Branded Pack
+19128022,{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack...,Drug,RxNorm,Branded Pack
+19128065,{7 (inert ingredients 1 MG Oral Tablet) / 21 (mestranol 0.05 MG / norethindrone 1 MG Oral Tablet) } Pack [Norinyl 1+50 28 Day],Drug,RxNorm,Branded Pack
+19128263,{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack...,Drug,RxNorm,Branded Pack
+1351705,0.25 ML leuprolide acetate 30 MG/ML Prefilled Syringe,Drug,RxNorm,Quant Clinical Drug
+19129144,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day],Drug,RxNorm,Branded Pack
+19129655,ampicillin 100 MG/ML Injectable Solution,Drug,RxNorm,Clinical Drug
+1729720,penicillin V,Drug,RxNorm,Ingredient
+19132304,levonorgestrel 0.000833 MG/HR Intrauterine System [Mirena],Drug,RxNorm,Branded Drug
+19133679,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day],Drug,RxNorm,Branded Pack
+19133768,acetaminophen 750 MG / hydrocodone bitartrate 7.5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19080230,milnacipran hydrochloride 100 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19133873,penicillin V potassium 250 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+19133905,penicillin V potassium 500 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1310034,3 ML amiodarone hydrochloride 50 MG/ML Prefilled Syringe,Drug,RxNorm,Quant Clinical Drug
+19134047,tramadol hydrochloride 50 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+1115171,naproxen sodium 220 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40160970,0.3 ML enoxaparin sodium 100 MG/ML Prefilled Syringe,Drug,RxNorm,Quant Clinical Drug
+40160973,0.4 ML enoxaparin sodium 100 MG/ML Prefilled Syringe,Drug,RxNorm,Quant Clinical Drug
+40160997,1 ML enoxaparin sodium 150 MG/ML Prefilled Syringe,Drug,RxNorm,Quant Clinical Drug
+40163554,warfarin sodium 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40162603,acetaminophen 300 MG / hydrocodone bitartrate 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40162606,acetaminophen 300 MG / hydrocodone bitartrate 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40162522,acetaminophen 325 MG / hydrocodone bitartrate 7.5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40166024,rimabotulinumtoxinB 5000 UNT/ML [Myobloc],Drug,RxNorm,Branded Drug Comp
+40163924,24 HR metformin hydrochloride 500 MG Extended Release Oral Tablet,Drug,RxNorm,Quant Clinical Drug
+40165015,meperidine hydrochloride 50 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40166320,methadone hydrochloride 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40166362,methadone hydrochloride 5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40166274,insulin lispro 100 UNT/ML Injectable Solution [Humalog],Drug,RxNorm,Branded Drug
+40168187,tranexamic acid 650 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40168884,benztropine mesylate 0.5 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40169216,120 ACTUAT fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler,Drug,RxNorm,Quant Clinical Drug
+40169281,60 ACTUAT fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler,Drug,RxNorm,Quant Clinical Drug
+40169222,3 ML liraglutide 6 MG/ML Pen Injector,Drug,RxNorm,Quant Clinical Drug
+40171902,verapamil hydrochloride 40 MG,Drug,RxNorm,Clinical Drug Comp
+40173590,alendronic acid 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40174052,trihexyphenidyl hydrochloride 2 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40174815,hydralazine hydrochloride 37.5 MG / isosorbide dinitrate 20 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40174880,levothyroxine sodium 0.075 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40221415,{5 (dienogest 2 MG / estradiol valerate 2 MG Oral Tablet) / 17 (dienogest 3 MG / estradiol valerate 2 MG Oral Tablet) / 2 (estradiol valerate 1 MG Oral Tablet) / 2 (estradiol valerate 3 MG Oral Tablet) / 2 (inert ingredients 1 MG Oral Tablet) } Pack [N...,Drug,RxNorm,Branded Pack
+40184084,hydroxychloroquine sulfate 200 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40185280,losartan potassium 25 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40185304,losartan potassium 50 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40221836,1 ML denosumab 60 MG/ML Prefilled Syringe,Drug,RxNorm,Quant Clinical Drug
+40221901,acetaminophen 300 MG / codeine phosphate 15 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40222846,memantine hydrochloride 2 MG/ML Oral Solution,Drug,RxNorm,Clinical Drug
+40223768,donepezil hydrochloride 10 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40223821,fexofenadine hydrochloride 30 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40223834,fexofenadine hydrochloride 60 MG Oral Tablet,Drug,RxNorm,Clinical Drug
+40224177,amlodipine 5 MG / hydrochlorothiazide 12.5 MG / olmesartan medoxomil 40 MG [Tribenzor],Drug,RxNorm,Branded Drug Comp
